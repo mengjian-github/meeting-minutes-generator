@@ -1354,6 +1354,8 @@
     }
   ],
   "footerNote": "Meeting Minutes Generator is an independent tool run by its owner and is not affiliated with Zoom, Microsoft or Otter. It is a minutes writer rather than a recorder: extraction is rule-based and local, missing facts stay blank, and nothing here is legal or governance advice.",
+  "contactEmail": "hello@meetingminutesgenerator.com",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-WYH4LJJCTT",
     "plausible": {
