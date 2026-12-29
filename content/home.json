@@ -18,32 +18,32 @@
   "sections": [
     {
       "id": "what-it-does",
-      "title": "What it produces",
-      "body": "The generator reads the raw text you already have and drafts structured minutes you edit before anyone sees them. Every extracted item keeps a link back to the line or timestamp it came from, so you can verify each decision in seconds rather than replaying the recording.",
+      "title": "What the meeting minutes generator extracts",
+      "body": "The meeting minutes generator turns text into a draft you can check against the original conversation. Try it with three lines from the same call. Put “Maya will send the draft by Friday” on the first line, “Budget not approved” on the second and “Decision: move kickoff to Monday” on the third. The sample button fills in those lines for you.\n\nRun the sample and look at the result before you try a longer transcript. You should find one decision, one task for Maya with a Friday deadline and a separate entry for the budget. If you only have a minute to check the record, read that budget line first. A missing “not” would give your team permission to spend money nobody approved.\n\nA useful way to read the meeting minutes generator output is to imagine that the person taking over tomorrow missed the call. They need to know what changed, what to do next and which questions to bring back. Use the following checks to turn a first draft into a handoff they can act on.\n\nIf you are taking minutes for the first time, start with a list of the three things you expect to find. Compare your list with the draft before you tidy up punctuation. A missing condition can matter more than five spelling errors. This is especially useful on handover calls where a person may be finishing one task and passing the next one to a colleague.",
       "items": [
         {
-          "title": "Attendees",
-          "body": "Speaker names parsed from the transcript become the attendee list. Names that appear only once or look like captions are left out rather than guessed; you confirm the final list."
+          "title": "Who took part",
+          "body": "Start with the people who spoke. A transcript with labels such as “Nia:” and “Eli:” gives the editor names to work with. A silent guest may be absent, while a heading written as “Project:” can end up in the list. Compare the names with the people who actually joined. Someone mentioned in a task can be its owner without having attended the meeting."
         },
         {
-          "title": "Topics",
-          "body": "The discussion is grouped into short topic headings, roughly in the order it happened, so the minutes follow the meeting agenda instead of the mess of live notes."
+          "title": "What the discussion covered",
+          "body": "Keep your agenda beside the draft. For a room move, the team might have discussed access, furniture and staffing, but only made a decision on access. Add that context to the note you send with the minutes. If a topic has no entry, check the source before assuming everybody agreed to leave it alone."
         },
         {
-          "title": "Decisions",
-          "body": "Confirmed decisions are listed as statements, each tied to the line that supports it. Proposals that were floated but never agreed, and statements that were rejected, stay separate so nothing unconfirmed reads as decided."
+          "title": "What changed",
+          "body": "Look for the exact commitment and its limits. “We agreed to keep the small room open” does not settle who will staff it or how late it stays open. The meeting minutes generator shows a source reference beside the extracted statement. Read the following lines as well. A later condition, objection or correction can change the meaning of the first statement."
         },
         {
-          "title": "Actions with owners and deadlines",
-          "body": "Task lines become action items with the owner and the deadline when the text states them, in the meeting minutes format secretaries expect: who does what, by when. Missing owners or dates are left blank, never invented. If Maya will send the draft by Friday, the item says exactly that."
+          "title": "Who owes the next step",
+          "body": "A good action contains a person, a deliverable and a time. Read “Sam said Maya will send the revised draft by Friday” carefully. Sam is reporting the task. Maya owns it. Check the owner label separately from the speaker and replace a relative date with a confirmed calendar date in the copy you circulate if two Fridays are plausible."
         },
         {
-          "title": "Unresolved questions",
-          "body": "Questions raised without an answer are collected in their own section, so the next meeting agenda can open with them instead of letting them disappear."
+          "title": "What still needs an answer",
+          "body": "Look through the questions once after checking the decisions. Someone may have answered a question twenty minutes after it was asked. Search the original text for the subject and check the response. Put only unanswered items on the next agenda. If someone agreed to investigate, include their name and what they will bring back."
         },
         {
-          "title": "Motions and votes",
-          "body": "For board meetings, motions, the mover and the vote outcome are kept as their own records when the source text states them. The tool adds no votes, no people and no dates that are not in your material."
+          "title": "Which motions need a record",
+          "body": "For a formal discussion, pair each motion with its actual wording and recorded outcome. A second means the motion progressed, not that it carried. Check amendments, abstentions and any counts against the chair’s record. Treat a missing result as a reason to check the notes before circulation, particularly if two similar proposals came up in succession."
         }
       ],
       "table": {
@@ -103,70 +103,70 @@
     },
     {
       "id": "how-it-works",
-      "title": "How it works",
-      "body": "Three steps, all on this page and all on your machine. There is nothing to install and nothing to sign up for; the whole tool runs in your browser.",
+      "title": "How to use the meeting minutes generator",
+      "body": "Start with a short passage you recognize. You can use the meeting minutes generator on typed notes, a plain text transcript or captions from a call. Choose the version that preserves the most useful context. Six clear lines of decisions and assignments can be easier to check than a complete transcript with no speaker labels.\n\nHere is a second example you can reproduce. Type each speaker on a new line. First write “Nia: We agreed to keep the small room open.” Then add “Eli: I will send the revised floor plan by Friday.” Finish with “Nia: Who will check the outlets?” In the draft, look for the room decision, Eli’s task and the outstanding question. The outlets still have no owner. Sending the floor plan does not make Eli responsible for electrical work.\n\nTry exporting that short meeting twice. In the plain text file, the question makes sense beside the decision. In a spreadsheet, it occupies a row of its own. Keep the column headings on the first row so the person opening the file knows which name belongs to the speaker and which one to the person doing the work.",
       "steps": [
         {
-          "title": "Bring your material",
-          "body": "Paste rough notes straight into the left pane, or import a UTF-8 TXT file, a Teams transcript or Zoom captions saved as VTT or SRT. Duplicate caption lines are removed automatically, and timestamps and speaker labels are parsed where they exist."
+          "title": "Choose the input",
+          "body": "Paste text into the notes box or select a TXT, VTT or SRT file. The file picker accepts up to 4 MiB. Export a text copy from your meeting service first if you have only a recording or a formatted document. For long calls, keep speaker changes on separate lines and keep the timing rows in caption files. Save the original in case you need to compare it later."
         },
         {
-          "title": "Generate the draft",
-          "body": "One click produces the draft minutes on the right: sections for attendees, topics, decisions, actions with owners and deadlines, unresolved questions and, where your material supports it, motions and votes. A one-click original sample shows the same path from a realistic meeting."
+          "title": "Set the date and run the draft",
+          "body": "Expand the optional meeting date if you want it in the heading. Use the day the group met. It can be different from the day you are writing up the notes. Run the meeting minutes generator, then check the title and participants before reading the individual entries. If you used the sample earlier, make sure the names and notes now belong to the right call."
         },
         {
-          "title": "Check each item against its source",
-          "body": "Every extracted line links back to the sentence or timestamp behind it. Click through the decisions first; they are the ones people argue about. Anything the text did not clearly establish stays out or stays blank."
+          "title": "Trace one item back",
+          "body": "On the room example, find the action about the floor plan and compare it with the second line of your input. A line number gives you a place to look in plain notes. Timed captions can also give you a playback position. For a disputed point, look on both sides of that position. The first sentence may be a proposal and the final answer may come from someone else."
         },
         {
-          "title": "Edit in place",
-          "body": "The draft is a normal editable document. Fix wording, merge topics, add the attendee who spoke off-mic. Your edits survive through to export, including line breaks and characters outside the basic Latin alphabet."
+          "title": "Make the smallest correction",
+          "body": "Click into an extracted sentence to correct a name, a document reference or a transcription mistake. Click outside the text to commit your edit, then check the exported wording. Read the owner and deadline tags separately. Changing the words of a task can leave its original tags in place. If the assignment itself is wrong, correct the source, generate again and inspect the new row."
         },
         {
-          "title": "Send it",
-          "body": "Export a real Word DOCX, print to PDF, copy plain text, or download a safe CSV of the action items for your task tracker. Replacing the input invalidates the previous output, so an old export can never carry a meeting it was not made from."
+          "title": "Choose a file for the reader",
+          "body": "Use Word when another person will revise the draft. Choose plain text for a short message or Markdown for a project page. The CSV includes a type column so you can separate tasks from decisions and questions. Filter for action before importing tasks. In the room example the CSV has three data rows, but exactly one of them belongs in a task tracker."
         }
       ]
     },
     {
       "id": "limits",
       "title": "What it does not do",
-      "body": "This is a minutes writer, not a meeting recorder. Knowing the boundary keeps expectations honest and keeps your meetings private.",
+      "body": "The meeting minutes generator works with the words you provide. It cannot settle who was in the room, tell whether a speaker was joking or recover the end of a call that was never recorded. Use it when you have text to organize and someone who can check the outcome.\n\nOne quick test is to read each action aloud with its owner and deadline. If it sounds more definite than the conversation you remember, go back to the source. For instance, “I could send a sketch” offers a possibility. “I will send the floor plan by Friday” makes a commitment. Converting one into the other would change the record.\n\nFor notes that mix two meetings, separate them before you begin. The meeting minutes generator treats the text in the box as one input. A decision to reopen a room in the morning and an instruction to close it later can both be accurate, yet the combined draft can be confusing without the two dates.",
       "items": [
         {
-          "title": "No recording or live transcription",
-          "body": "The tool does not join calls, record audio or transcribe speech. It works on text you already have: notes you typed, a Teams transcript you exported, Zoom or other captions saved as VTT or SRT. If your workflow starts from recorded audio, dedicated transcription services such as Otter cover that first step [Otter.ai pricing](https://otter.ai/pricing) (read 2026-12-29); meeting.ai sells a comparable recording-to-minutes pipeline [meeting.ai pricing](https://meeting.ai/pricing) (read 2026-12-29). This site does the minutes step after that, without either one's account or subscription."
+          "title": "Start after transcription",
+          "body": "This page does not join calls or convert sound to words. If you have a recording, use the approved transcription option in your meeting service first. If you are comparing separate transcription services, check what is included on the [Otter.ai pricing](https://otter.ai/pricing) and [meeting.ai pricing](https://meeting.ai/pricing) pages. Neither service is needed for notes you already have in text form."
         },
         {
-          "title": "No cloud round trip",
-          "body": "Extraction runs in your browser. Meeting content is not transmitted, logged or stored; there is no server copy, no session history and no account to hold it. Clearing the editor removes it."
+          "title": "Keep track of local copies",
+          "body": "The meeting minutes generator processes the notes in your browser without a sign-up. You decide where exported files go. On a shared computer, check the download folder and any clipboard or document sync settings before working with private details. Close the draft when you are finished and keep the version you actually sent in the location your team uses for records."
         },
         {
-          "title": "Rules, not mind reading",
-          "body": "Extraction is deterministic and local: it reads what the text states. Implied agreements, sarcasm, a decision made by nodding, all invisible. That is why proposals and negations are kept apart from confirmed decisions, and why missing facts are left blank instead of filled."
+          "title": "Check context and omissions",
+          "body": "Short fragments can be ambiguous. In a test with rough notes, a sentence about rejecting a late opening did not appear in the plain text draft. The sample’s explicit “Budget not approved” did appear as a separate entry. Look for decisions that are missing as well as entries that are wrong. A clean page can hide a gap in coverage."
         },
         {
-          "title": "English first",
-          "body": "Parsing is tuned for English meetings. Other Latin-script text usually imports fine, but speaker detection and decision wording are built around English phrasing."
+          "title": "Check language and names",
+          "body": "English phrases about agreement, tasks and deadlines give the parser useful clues. With mixed languages or initials, check each name and carry over the speaker’s original wording where a translation could change the meaning. If the source uses two people called Alex, distinguish them in the transcript before generating and inspect both assignments afterward."
         }
       ]
     },
     {
       "id": "worked-example",
-      "title": "A worked example",
-      "body": "The fastest way to judge output quality is to see one small meeting travel from messy notes to sendable minutes. The built-in sample on this page follows exactly this path, with its own longer material.",
+      "title": "One call, three speakers, two different responsibilities",
+      "body": "The caption example below shows a distinction that is easy to miss in a summary. Maya speaks about the kickoff. Sam describes a task for Maya. Leah asks about a budget. You can load these exact cues into the meeting minutes generator and compare the names and times one entry at a time.\n\nFor a quick quality check, ask someone who missed the meeting to look at the exported file. Can they say what moves to Monday, who needs to send a document and whether money is available? Two answers should be clear. The budget is still a question in this example. That is a different outcome from the rejected budget in the short sample at the top.",
       "steps": [
         {
-          "title": "The rough notes a coordinator brings",
-          "body": "Half a page of shorthand from a project call, typed live and never cleaned up: 'kickoff slips, design review late', 'agreed move kickoff Monday', 'Maya to send draft by Fri', 'budget not approved, hold', 'ask: cap vendor seats at 10?'. No speaker labels, no timestamps, inconsistent abbreviations. Most note-takers send something close to this."
+          "title": "Read the cues in order",
+          "body": "Start at one second with Maya’s kickoff decision. At four seconds, listen for the person Sam names. At eight seconds, read Leah’s question to the end. Those three moments are enough to check whether the draft keeps the time, speaker and role of each line separate. Keep the captions alongside the draft until you have checked all three."
         },
         {
-          "title": "What the draft minutes return",
-          "body": "Under Decisions: 'Move the kickoff to Monday', linked to the line that said so. Under Actions: 'Maya — send the draft — deadline Friday'. The budget line appears as a rejected proposal, not as a decision. 'Cap vendor seats at 10?' is filed under Unresolved questions. The attendee and topic sections carry placeholders for the names the shorthand never recorded."
+          "title": "Compare the task and its source",
+          "body": "Under the action, the speaker reference should point back to Sam while the owner is Maya. If you are preparing the task list, send the assignment to Maya and retain Sam’s line for context. In the meeting minutes generator, the displayed time is a reference into the captions. It says when Sam spoke, not when the draft is due."
         },
         {
-          "title": "Verify, finish, send",
-          "body": "You click the decision's link to check it really was agreed, type the two missing attendee names, and export the DOCX. Total editing time on a meeting this size is a couple of minutes, and every line a reader challenges traces back to a source line."
+          "title": "Prepare the follow-up",
+          "body": "Send the revised kickoff date to the people who manage the calendar. Put the draft and its Friday deadline on Maya’s list. Bring the budget question to the person who can confirm approval. Export one reviewed copy and reopen it to check the names, the deadline and the question before sharing. For problems with a longer caption file, the guide below walks through a separate timed example."
         }
       ]
     }
