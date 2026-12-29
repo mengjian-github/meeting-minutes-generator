@@ -9,6 +9,8 @@ export const en = {
   fileLabel: "Import a transcript file",
   fileHint: "TXT, VTT or SRT, up to a few MB",
   chooseFile: "Choose file",
+  advancedLabel: "Optional: meeting date",
+  moreFormats: "More formats",
   sampleButton: "Try a sample meeting",
   sampleLoaded: "Sample meeting loaded. Press “Draft meeting minutes” to see the result.",
   clearButton: "Clear notes",

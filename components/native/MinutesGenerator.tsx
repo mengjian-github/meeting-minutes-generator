@@ -53,6 +53,13 @@ function ItemList({
   onEdit: (kind: ItemKind, id: string, text: string) => void;
 }) {
   if (items.length === 0) return null;
+  const kindLabels: Record<string, string> = {
+    decision: ui.decisions,
+    action: ui.actions,
+    question: ui.questions,
+    motion: ui.motions,
+    rejected: ui.rejected,
+  };
   return (
     <ul className="mins-list">
       {items.map((it) => (
@@ -62,7 +69,7 @@ function ItemList({
             contentEditable
             suppressContentEditableWarning
             role="textbox"
-            aria-label={`${ui.resultTitle}: ${ui.decisions}`}
+            aria-label={`${ui.resultTitle}: ${kindLabels[kind]}`}
             onBlur={(e) => {
               const next = (e.currentTarget.textContent ?? "").replace(/\s+/g, " ").trim();
               if (next && next !== it.text) onEdit(kind, it.id, next);
@@ -358,19 +365,22 @@ export default function MinutesGenerator({ ui }: Props) {
               />
               <span className="mins-file-name">{fileName || ui.fileHint}</span>
             </div>
-            <div className="mins-date">
-              <label htmlFor="mins-date" className="mins-label mins-label-sm">
-                {ui.dateLabel}
-              </label>
-              <input
-                id="mins-date"
-                type="date"
-                className="mins-date-input"
-                data-tool-input="meeting-date"
-                value={meetingDate}
-                onChange={(e) => setMeetingDate(e.target.value)}
-              />
-            </div>
+            <details className="mins-advanced">
+              <summary className="mins-advanced-summary">{ui.advancedLabel}</summary>
+              <div className="mins-date">
+                <label htmlFor="mins-date" className="mins-label mins-label-sm">
+                  {ui.dateLabel}
+                </label>
+                <input
+                  id="mins-date"
+                  type="date"
+                  className="mins-date-input"
+                  data-tool-input="meeting-date"
+                  value={meetingDate}
+                  onChange={(e) => setMeetingDate(e.target.value)}
+                />
+              </div>
+            </details>
           </div>
           <div className="mins-action-row">
             <button
@@ -479,18 +489,23 @@ export default function MinutesGenerator({ ui }: Props) {
                 <button type="button" className="mins-export" data-export="docx" onClick={() => void exportDocx()}>
                   {ui.exportDocx}
                 </button>
-                <button type="button" className="mins-export" data-export="csv" onClick={exportCsv}>
-                  {ui.exportCsv}
-                </button>
-                <button type="button" className="mins-export" data-export="md" onClick={exportMarkdown}>
-                  {ui.exportMarkdown}
-                </button>
-                <button type="button" className="mins-export" data-export="copy" onClick={() => void copyText()}>
-                  {ui.copyText}
-                </button>
-                <button type="button" className="mins-export" data-export="txt" onClick={exportPlain}>
-                  {ui.printButton}
-                </button>
+                <details className="mins-more-exports">
+                  <summary className="mins-advanced-summary">{ui.moreFormats}</summary>
+                  <div className="mins-exports-row">
+                    <button type="button" className="mins-export" data-export="csv" onClick={exportCsv}>
+                      {ui.exportCsv}
+                    </button>
+                    <button type="button" className="mins-export" data-export="md" onClick={exportMarkdown}>
+                      {ui.exportMarkdown}
+                    </button>
+                    <button type="button" className="mins-export" data-export="copy" onClick={() => void copyText()}>
+                      {ui.copyText}
+                    </button>
+                    <button type="button" className="mins-export" data-export="txt" onClick={exportPlain}>
+                      {ui.printButton}
+                    </button>
+                  </div>
+                </details>
               </div>
               {status ? (
                 <p className="mins-status" role="status" aria-live="polite">

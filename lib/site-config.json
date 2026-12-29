@@ -101,6 +101,20 @@
       "lastModified": "2026-12-29"
     },
     {
+      "path": "/guide/",
+      "contentKey": "guide",
+      "title": "Formats, Transcripts and Troubleshooting — Meeting Minutes Generator",
+      "description": "How to format Teams and Zoom caption files, what a good transcript looks like, and fixes for common parsing problems in Meeting Minutes Generator.",
+      "index": true,
+      "canonical": "/guide/",
+      "navLabel": "Guide",
+      "role": "content",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "lastModified": "2026-12-30"
+    },
+    {
       "path": "/terms/",
       "contentKey": "terms",
       "title": "Terms of Use — Meeting Minutes Generator",
@@ -160,6 +174,10 @@
     {
       "label": "Generator",
       "href": "/"
+    },
+    {
+      "label": "Guide",
+      "href": "/guide/"
     }
   ],
   "navGroups": [],

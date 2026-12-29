@@ -40,6 +40,9 @@ export function HomePage() {
             <p className="section-p">
               Paste a meeting transcript, drop a .vtt or .txt file, and keep every line and export on your device.
             </p>
+            <p className="section-p closing-guide-link">
+              <a href="/guide/">Read the full guide</a> — file formats, a transcript walkthrough and fixes when a result looks wrong.
+            </p>
             <a href="#tool" className="btn-primary">
               {ui.primaryReady}
             </a>
