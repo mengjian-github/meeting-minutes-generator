@@ -46,6 +46,7 @@ export function ContactPage() {
       </a>
       <SiteHeader />
       <main id="main">
+        <article>
         <header className="page-hero page-hero--contact">
           <div className="page-wrap">
             <h1>{content.h1}</h1>
@@ -129,6 +130,7 @@ export function ContactPage() {
           ))}
           <PageFaq content={content} />
         </div>
+      </article>
       </main>
       <SiteFooter />
     </>

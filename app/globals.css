@@ -70,7 +70,7 @@
 /* ---------- Header ---------- */
 
 .site-header {
-  border-bottom: 1px solid rgba(244, 245, 239, 0.18);
+  /* hairline removed */
 }
 .site-header-inner {
   max-width: 1040px;
@@ -224,7 +224,7 @@
   max-width: 1040px;
   margin: 18px auto 0;
   padding: 16px 24px 0;
-  border-top: 1px solid rgba(244, 245, 239, 0.18);
+  /* hairline removed */
   display: flex;
   flex-wrap: wrap;
   gap: 8px 24px;
@@ -240,7 +240,7 @@
 
 .page-hero {
   background: var(--surface);
-  border-bottom: 1px solid rgba(22, 33, 30, 0.12);
+  /* hairline removed */
   padding: 44px 0 40px;
   margin-bottom: 40px;
 }
@@ -566,7 +566,7 @@
 .data-table td {
   text-align: left;
   padding: 10px 14px;
-  border-bottom: 1px solid rgba(22, 33, 30, 0.14);
+  /* hairline removed */
 }
 .data-table th {
   font-family: "Chivo", system-ui, sans-serif;
@@ -728,14 +728,13 @@
   outline-offset: 2px;
 }
 .mins-primary.is-not-ready {
-  background: var(--accent);
-  color: var(--on-accent);
-  opacity: 0.45;
-  cursor: not-allowed;
+  background: #2c5a50;
+  color: #eaf3ef;
+  border: 2px solid #2c5a50;
 }
 .mins-primary.is-not-ready:hover {
-  background: var(--accent);
-  border-color: var(--accent);
+  background: #23493f;
+  border-color: #23493f;
 }
 @media (prefers-reduced-motion: reduce) {
   .mins-primary {
@@ -970,4 +969,89 @@
   .closing-section {
     display: none;
   }
+}
+
+
+/* Contrast, alignment and grid containment fixes */
+.ss-footer { color: var(--field-text); }
+.ss-footer h2, .ss-footer h3 { color: var(--field-text); }
+.ss-footer a { color: var(--field-text); }
+
+.section-p a, .section-body a, .page-lede a, .doc-section a, .content-section p a, .content-section li a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
+}
+
+.ss-skip { left: 8px; inset-inline-start: 8px; }
+.ss-skip:focus, .ss-skip:focus-visible { left: 8px; inset-inline-start: 8px; }
+
+.home-body, .content-section, .content-section-inner, .doc-section, .doc-section-inner, .closing-section, .home-hero > * {
+  min-width: 0;
+}
+.content-section-inner, .doc-section-inner, .home-body {
+  grid-template-columns: minmax(0, 1fr);
+}
+.home-body { padding-inline: 0; }
+.table-scroll { max-width: 100%; overflow-x: auto; }
+
+
+/* ---- turn 21 fixes ---- */
+/* skip link stays offscreen until focused, no transforms */
+.ss-skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  width: max-content;
+}
+.ss-skip:focus {
+  left: 8px;
+  top: 8px;
+  z-index: 60;
+}
+/* paragraphs capped for reading measure */
+.doc-section p,
+.section-p,
+.terms-card p,
+.cookies-summary {
+  max-width: 76ch;
+}
+/* inline links carry an underline everywhere */
+.section-p a,
+.doc-section a,
+.terms-card a,
+.cookies-summary a,
+.page-lede a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+/* footer note cannot overflow at 320px */
+.ss-footer-brand {
+  min-width: 0;
+  max-width: 100%;
+}
+.ss-footer-note {
+  display: block;
+  max-width: 100%;
+}
+
+/* linked-list guard: text lines and page boxes stay inside narrow screens */
+.ss-footer-brand {
+  min-width: 0;
+}
+.ss-footer-note {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+/* reading measure for long legal sections */
+.doc-section p,
+.section-p {
+  max-width: 78ch;
+}
+/* prose links underlined so links never rely on colour alone */
+.doc-section p a,
+.page-lede a,
+.cookies-summary a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }

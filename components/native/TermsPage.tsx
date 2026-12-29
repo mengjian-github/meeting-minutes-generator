@@ -11,6 +11,7 @@ export function TermsPage() {
       </a>
       <SiteHeader />
       <main id="main">
+        <article>
         <header className="page-hero page-hero--tint">
           <div className="page-wrap">
             <h1>{content.h1}</h1>
@@ -34,6 +35,7 @@ export function TermsPage() {
             </a>
           </section>
         </div>
+      </article>
       </main>
       <SiteFooter />
     </>

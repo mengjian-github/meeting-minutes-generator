@@ -11,6 +11,7 @@ export function PrivacyPage() {
       </a>
       <SiteHeader />
       <main id="main">
+        <article>
         <header className="page-hero">
           <div className="page-wrap">
             <h1>{content.h1}</h1>
@@ -45,6 +46,7 @@ export function PrivacyPage() {
             <PageFaq content={content} />
           </div>
         </div>
+      </article>
       </main>
       <SiteFooter />
     </>

@@ -12,6 +12,7 @@ export function CookiesPage() {
       </a>
       <SiteHeader />
       <main id="main">
+        <article>
         <header className="page-hero page-hero--cookies">
           <div className="page-wrap">
             <h1>{content.h1}</h1>
@@ -41,6 +42,7 @@ export function CookiesPage() {
             </Link>
           </div>
         </div>
+      </article>
       </main>
       <SiteFooter />
     </>

@@ -377,7 +377,6 @@ export default function MinutesGenerator({ ui }: Props) {
               type="button"
               className={"mins-primary" + (hasNotes ? "" : " is-not-ready")}
               data-jtbd-action="generate"
-              aria-disabled={hasNotes && !busy ? undefined : "true"}
               onClick={run}
             >
               {busy ? ui.primaryWorking : hasNotes ? ui.primaryReady : ui.primaryNotReady}
