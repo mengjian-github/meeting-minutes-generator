@@ -196,6 +196,11 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+import { handleShipsiteRelay } from "./lib/shipsite-relay.mjs";
+import { handleAuthMe, handleAuthLogout, handleAuthConfig, handleAuthStart, handleAuthCallback } from "./backend/auth.mjs";
+import { fulfillStripeEvent, handlePayWebhook, handlePayPlan } from "./backend/pay.mjs";
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -203,6 +208,34 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    // Platform sign-in + Stripe relay: mounted before any site handler or
+    // static fallback. Each returns null when the route is not bound to it,
+    // and the site's own fallback handlers below answer instead.
+    const authResponse = await handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID });
+    if (authResponse) return authResponse;
+    const relayResponse = await handleShipsiteRelay(request, env, { projectId: env.SHIPSITE_PROJECT_ID, fulfill: (event, e) => fulfillStripeEvent(event, e) });
+    if (relayResponse) return relayResponse;
+    if (url.pathname === "/api/auth/me") {
+      return handleAuthMe(request, env);
+    }
+    if (url.pathname === "/api/auth/logout") {
+      return handleAuthLogout(request, env);
+    }
+    if (url.pathname === "/api/auth/config") {
+      return handleAuthConfig(request, env);
+    }
+    if (url.pathname === "/api/auth/google/start") {
+      return handleAuthStart(request, env);
+    }
+    if (url.pathname === "/api/auth/google/callback") {
+      return handleAuthCallback(request, env);
+    }
+    if (url.pathname === "/api/pay/webhook") {
+      return handlePayWebhook(request, env);
+    }
+    if (url.pathname === "/api/pay/plan") {
+      return handlePayPlan(request, env);
+    }
     if (url.pathname === "/api/_site/contact") {
       const { handleContact } = await import("./backend/contact.mjs");
       return handleContact(request, env);
