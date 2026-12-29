@@ -1,0 +1,51 @@
+{
+  "title": "Terms of Use — Meeting Minutes Generator",
+  "description": "Plain terms for Meeting Minutes Generator: free to use, your content stays yours, the service is provided as is. Read the terms of use.",
+  "h1": "Terms of use",
+  "heroText": "These terms govern your use of Meeting Minutes Generator, a free browser-based editor that turns rough notes or caption files into editable minutes. By using the site you accept them.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "your-content",
+      "title": "Your content stays yours",
+      "body": "Everything you paste, open or edit — including any board meeting minutes you draft — belongs to you or your organisation. We claim no rights to it, and since it never leaves your device, we cannot see it.",
+      "items": [
+        {
+          "title": "Acceptable use",
+          "body": "Use the site for real minutes of meetings you are entitled to document. Do not use it to process material you have no right to process, or to misrepresent who attended or decided what."
+        },
+        {
+          "title": "No professional advice",
+          "body": "The tool formats and structures what you give it; it does not judge whether your minutes satisfy legal, regulatory or governance requirements. For motions and votes with legal effect, have the appropriate officer or adviser review the result."
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "title": "The service",
+      "body": "Meeting Minutes Generator is provided as is, free of charge, with no account required. Features may change; the site is independent and not affiliated with Zoom, Microsoft Teams, Otter or any other product it can read files from or be compared with.",
+      "items": [
+        {
+          "title": "Liability",
+          "body": "To the extent permitted by law, the owner is not liable for losses arising from use of the site, including reliance on a generated draft without reviewing it. Questions go through the [contact form](/contact/); the [privacy policy](/privacy/) explains how meeting content is handled."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does it cost anything?",
+      "answer": "No. The editor, the template library, Word export and CSV export are free, with no account required. There is no paid tier, so there is nothing to subscribe to or cancel."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of use",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Meeting Minutes Generator"
+    },
+    "url": "https://meetingminutesgenerator.com/terms/"
+  }
+}

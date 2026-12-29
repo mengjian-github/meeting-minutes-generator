@@ -1,0 +1,59 @@
+{
+  "title": "Contact Meeting Minutes Generator",
+  "description": "Write to Meeting Minutes Generator about a result, a missing feature or privacy. The message form on this page reaches the owner directly.",
+  "h1": "Contact",
+  "heroText": "Meeting Minutes Generator is run by its owner, and the message form on this page goes straight to them. Write about anything on the site: a result that looks wrong, a format the editor does not accept, or a question about how your notes are handled.",
+  "ctas": [
+    {
+      "label": "Open the editor",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Most messages fall into one of these groups. Whichever yours is, the more specific you are, the faster it can be fixed.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Include the rough notes or Zoom transcript you pasted, the minutes the tool produced, and what you expected instead — for example an action item that was missed, or a speaker name parsed incorrectly."
+        },
+        {
+          "title": "A file or feature problem",
+          "body": "Say what you tried to open or export and what happened: a VTT or SRT file that would not parse, [action item CSV](/) output that lost characters, or Word export formatting you could not use."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Describe the meeting situation the site does not cover yet — board [meeting minutes](/) sections, a template you need, a way to handle [open questions](/) — and how often you would use it."
+        },
+        {
+          "title": "A privacy or deletion question",
+          "body": "Nothing you paste is transmitted or stored, so there is normally nothing to delete. If you believe otherwise, say what happened and when; see the [privacy policy](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "what-to-include",
+      "title": "What to include",
+      "body": "For anything that behaves wrong, include the input you gave and the result you expected. A screenshot of the editor helps; a full meeting transcript is not needed when the same problem appears with the sample notes.",
+      "items": [
+        {
+          "title": "What we cannot help with",
+          "body": "This site cannot review whether your minutes satisfy legal or governance rules for your organisation, help with a competing product's account or billing, or draft minutes for a meeting it did not process. Everything the tool does, it does in your browser with no account required; see the home page for what it does today."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Meeting Minutes Generator"
+    },
+    "url": "https://meetingminutesgenerator.com/contact/"
+  }
+}

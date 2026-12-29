@@ -1,0 +1,55 @@
+{
+  "title": "Privacy Policy — Meeting Minutes Generator",
+  "description": "Meeting Minutes Generator processes your notes in your browser. Nothing is uploaded, logged or persisted. Read the short privacy policy.",
+  "h1": "Privacy policy",
+  "heroText": "This site was built so that your meeting content never leaves your device. Notes, caption files and the minutes you edit are processed in your browser; they are never transmitted, logged or persisted anywhere.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-we-process",
+      "title": "What the tool processes",
+      "body": "Paste rough notes or open a plain-text file, a Teams caption file, or a [Zoom transcript](/) in VTT or SRT form. The file is read locally by your browser, parsed into attendees, topics, decisions, [action items](/) and open questions, and shown in the editor. No copy of your input or output is sent to a server.",
+      "items": [
+        {
+          "title": "What is never collected",
+          "body": "Meeting content, speaker names, timestamps and your edits are never transmitted, logged or persisted. The site runs no meeting bot, performs no cloud transcription, and records no session replay in the editor."
+        },
+        {
+          "title": "Outputs you create",
+          "body": "Export to Word (DOCX), print to PDF, copied text and [action item CSV](/) downloads are produced in your browser from the document you are editing. They pass through your browser's own download or clipboard feature and are handled like any file you create yourself."
+        }
+      ]
+    },
+    {
+      "id": "accounts",
+      "title": "Accounts and tracking",
+      "body": "No account required: the tool works anonymously from the first screen, so there is no sign-up data to store. The site sets no advertising or analytics tracking cookies; see the [cookie notice](/cookies/) for the small amount the site may store locally.",
+      "items": [
+        {
+          "title": "Changes and requests",
+          "body": "If this policy changes materially, the date at the top changes with it. Questions or requests go through the [contact form](/contact/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do my meeting notes ever reach your servers?",
+      "answer": "No. The parsing, the minutes draft and every export happen inside your browser on your device. The site has no meeting bot and no cloud transcription, and nothing you paste or open is transmitted, logged or stored by us."
+    },
+    {
+      "question": "Can you delete data about me?",
+      "answer": "There is normally nothing to delete, because meeting content is never transmitted or persisted. If you believe data about you exists somewhere on our side, write through the contact form with what happened and when."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Meeting Minutes Generator"
+    },
+    "url": "https://meetingminutesgenerator.com/privacy/"
+  }
+}

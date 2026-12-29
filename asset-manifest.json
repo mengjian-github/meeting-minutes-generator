@@ -1,0 +1,10 @@
+{
+  "available": [
+    "/images/entities/row-decision.svg",
+    "/images/entities/row-negation.svg",
+    "/images/entities/row-action.svg",
+    "/images/entities/row-question.svg",
+    "/images/entities/row-blank.svg"
+  ],
+  "missing": []
+}

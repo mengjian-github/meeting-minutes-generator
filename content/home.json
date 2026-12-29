@@ -1,0 +1,240 @@
+{
+  "title": "Meeting Minutes Generator — Free, Private, In Your Browser",
+  "description": "Turn rough notes or a Teams transcript into clean meeting minutes right in your browser. Free, no sign-up, nothing uploaded. Decisions, actions and owners, ready to send.",
+  "h1": "Meeting Minutes Generator",
+  "heroText": "Paste rough notes or import a Teams transcript or Zoom captions as VTT or SRT, and this tool turns them into sendable meeting minutes in one click: attendees, topics, decisions, actions with owners and deadlines, and the open questions that are still unresolved. It runs in your browser, free and with no account, and your meeting content never leaves your device.",
+  "ctas": [
+    {
+      "label": "Try a sample meeting",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See what stays private",
+      "href": "/privacy/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-does",
+      "title": "What it produces",
+      "body": "The generator reads the raw text you already have and drafts structured minutes you edit before anyone sees them. Every extracted item keeps a link back to the line or timestamp it came from, so you can verify each decision in seconds rather than replaying the recording.",
+      "items": [
+        {
+          "title": "Attendees",
+          "body": "Speaker names parsed from the transcript become the attendee list. Names that appear only once or look like captions are left out rather than guessed; you confirm the final list."
+        },
+        {
+          "title": "Topics",
+          "body": "The discussion is grouped into short topic headings, roughly in the order it happened, so the minutes follow the meeting agenda instead of the mess of live notes."
+        },
+        {
+          "title": "Decisions",
+          "body": "Confirmed decisions are listed as statements, each tied to the line that supports it. Proposals that were floated but never agreed, and statements that were rejected, stay separate so nothing unconfirmed reads as decided."
+        },
+        {
+          "title": "Actions with owners and deadlines",
+          "body": "Task lines become action items with the owner and the deadline when the text states them, in the meeting minutes format secretaries expect: who does what, by when. Missing owners or dates are left blank, never invented. If Maya will send the draft by Friday, the item says exactly that."
+        },
+        {
+          "title": "Unresolved questions",
+          "body": "Questions raised without an answer are collected in their own section, so the next meeting agenda can open with them instead of letting them disappear."
+        },
+        {
+          "title": "Motions and votes",
+          "body": "For board meetings, motions, the mover and the vote outcome are kept as their own records when the source text states them. The tool adds no votes, no people and no dates that are not in your material."
+        }
+      ],
+      "table": {
+        "caption": "Where each kind of line lands in the minutes",
+        "columns": [
+          "What the text says",
+          "Where it lands"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Decision: move kickoff to Monday",
+              "Confirmed decision, linked to its source line"
+            ],
+            "status": "working",
+            "recordKey": "row-decision",
+            "observedAt": "2026-12-29"
+          },
+          {
+            "cells": [
+              "Budget not approved",
+              "Rejected proposal, kept separate from decisions"
+            ],
+            "status": "working",
+            "recordKey": "row-negation",
+            "observedAt": "2026-12-29"
+          },
+          {
+            "cells": [
+              "Maya will send the draft by Friday",
+              "Action item: owner Maya, deadline Friday"
+            ],
+            "status": "working",
+            "recordKey": "row-action",
+            "observedAt": "2026-12-29"
+          },
+          {
+            "cells": [
+              "Should we revisit the vendor cap?",
+              "Unresolved question, carried to the next agenda"
+            ],
+            "status": "working",
+            "recordKey": "row-question",
+            "observedAt": "2026-12-29"
+          },
+          {
+            "cells": [
+              "No date or owner named",
+              "Left blank in the minutes"
+            ],
+            "status": "working",
+            "recordKey": "row-blank",
+            "observedAt": "2026-12-29"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Three steps, all on this page and all on your machine. There is nothing to install and nothing to sign up for; the whole tool runs in your browser.",
+      "steps": [
+        {
+          "title": "Bring your material",
+          "body": "Paste rough notes straight into the left pane, or import a UTF-8 TXT file, a Teams transcript or Zoom captions saved as VTT or SRT. Duplicate caption lines are removed automatically, and timestamps and speaker labels are parsed where they exist."
+        },
+        {
+          "title": "Generate the draft",
+          "body": "One click produces the draft minutes on the right: sections for attendees, topics, decisions, actions with owners and deadlines, unresolved questions and, where your material supports it, motions and votes. A one-click original sample shows the same path from a realistic meeting."
+        },
+        {
+          "title": "Check each item against its source",
+          "body": "Every extracted line links back to the sentence or timestamp behind it. Click through the decisions first; they are the ones people argue about. Anything the text did not clearly establish stays out or stays blank."
+        },
+        {
+          "title": "Edit in place",
+          "body": "The draft is a normal editable document. Fix wording, merge topics, add the attendee who spoke off-mic. Your edits survive through to export, including line breaks and characters outside the basic Latin alphabet."
+        },
+        {
+          "title": "Send it",
+          "body": "Export a real Word DOCX, print to PDF, copy plain text, or download a safe CSV of the action items for your task tracker. Replacing the input invalidates the previous output, so an old export can never carry a meeting it was not made from."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What it does not do",
+      "body": "This is a minutes writer, not a meeting recorder. Knowing the boundary keeps expectations honest and keeps your meetings private.",
+      "items": [
+        {
+          "title": "No recording or live transcription",
+          "body": "The tool does not join calls, record audio or transcribe speech. It works on text you already have: notes you typed, a Teams transcript you exported, Zoom or other captions saved as VTT or SRT. If your workflow starts from recorded audio, dedicated transcription services such as Otter cover that first step [Otter.ai pricing](https://otter.ai/pricing) (read 2026-12-29); meeting.ai sells a comparable recording-to-minutes pipeline [meeting.ai pricing](https://meeting.ai/pricing) (read 2026-12-29). This site does the minutes step after that, without either one's account or subscription."
+        },
+        {
+          "title": "No cloud round trip",
+          "body": "Extraction runs in your browser. Meeting content is not transmitted, logged or stored; there is no server copy, no session history and no account to hold it. Clearing the editor removes it."
+        },
+        {
+          "title": "Rules, not mind reading",
+          "body": "Extraction is deterministic and local: it reads what the text states. Implied agreements, sarcasm, a decision made by nodding, all invisible. That is why proposals and negations are kept apart from confirmed decisions, and why missing facts are left blank instead of filled."
+        },
+        {
+          "title": "English first",
+          "body": "Parsing is tuned for English meetings. Other Latin-script text usually imports fine, but speaker detection and decision wording are built around English phrasing."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example",
+      "body": "The fastest way to judge output quality is to see one small meeting travel from messy notes to sendable minutes. The built-in sample on this page follows exactly this path, with its own longer material.",
+      "steps": [
+        {
+          "title": "The rough notes a coordinator brings",
+          "body": "Half a page of shorthand from a project call, typed live and never cleaned up: 'kickoff slips, design review late', 'agreed move kickoff Monday', 'Maya to send draft by Fri', 'budget not approved, hold', 'ask: cap vendor seats at 10?'. No speaker labels, no timestamps, inconsistent abbreviations. Most note-takers send something close to this."
+        },
+        {
+          "title": "What the draft minutes return",
+          "body": "Under Decisions: 'Move the kickoff to Monday', linked to the line that said so. Under Actions: 'Maya — send the draft — deadline Friday'. The budget line appears as a rejected proposal, not as a decision. 'Cap vendor seats at 10?' is filed under Unresolved questions. The attendee and topic sections carry placeholders for the names the shorthand never recorded."
+        },
+        {
+          "title": "Verify, finish, send",
+          "body": "You click the decision's link to check it really was agreed, type the two missing attendee names, and export the DOCX. Total editing time on a meeting this size is a couple of minutes, and every line a reader challenges traces back to a source line."
+        }
+      ]
+    },
+    {
+      "id": "format",
+      "title": "Choosing a meeting minutes format",
+      "body": "The same editor produces minutes at three levels of formality, because a Tuesday stand-up and a board meeting are judged by different readers. Start from who will receive the document and what they need to trust.",
+      "items": [
+        {
+          "title": "Weekly team minutes",
+          "body": "Keep them short: attendees, three or four topic headings, decisions, and the action list with owners and deadlines. These minutes exist so absent colleagues can catch up and owners cannot forget a date; anything longer stops being read."
+        },
+        {
+          "title": "Project kickoff minutes",
+          "body": "Add scope decisions and open questions. A kickoff minutes is the reference the team argues from in week six, so every scope statement and unresolved question earns its place, each linked back to the discussion that produced it."
+        },
+        {
+          "title": "Board minutes",
+          "body": "Formal minutes carry the agenda items in order, motions and votes with mover and outcome, and matters arising from the previous minutes. Precision matters more than brevity because the document can be read into governance disputes; the tool keeps each motion and its vote as separate, checkable records."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "title": "When the input looks wrong",
+      "body": "The editor tells you what it could not read instead of producing minutes from nothing. These are the cases you can hit and what to do about each.",
+      "items": [
+        {
+          "title": "Empty editor",
+          "body": "Generating with nothing in the pane shows a clear empty state rather than blank minutes. Paste text or import a file first."
+        },
+        {
+          "title": "Unsupported file type",
+          "body": "The importer accepts UTF-8 text, VTT and SRT. A PDF, DOCX or spreadsheet pasted as a whole usually arrives as garbled text; copy the readable transcript text out of it and paste that instead."
+        },
+        {
+          "title": "Malformed captions",
+          "body": "Broken or truncated caption files still import: lines without timestamps are treated as plain text, and duplicate caption repeats are collapsed. If speaker names look wrong, edit the attendee list; the minutes will follow your correction."
+        },
+        {
+          "title": "Missing timestamps",
+          "body": "Raw notes rarely carry timestamps, so links point to source lines rather than times. VTT and SRT imports link actions and decisions to their timestamps where the captions have them."
+        },
+        {
+          "title": "Odd characters",
+          "body": "Accented names, CJK characters and other Unicode survive import, editing and export unchanged. If a paste looks wrong, the source copied from a PDF often carries invisible spacing; retype that line."
+        }
+      ]
+    },
+    {
+      "id": "transcript-example",
+      "title": "From a Teams transcript to timestamped minutes",
+      "body": "Captions from a recorded call are a different starting problem: too much text, not too little. The same generator handles that direction, and the differences are worth seeing before you paste an hour of dialogue.",
+      "steps": [
+        {
+          "title": "What a raw transcript looks like",
+          "body": "A saved Teams transcript reads as one speaker turn after another: 'Sarah Chen (10:14): Let's finalize the launch date' and so on for an hour. Captions often repeat a phrase three times as the caption stream refreshes, and two speakers sometimes overlap into one garbled block. Importing the file hands all of that to the editor at once."
+        },
+        {
+          "title": "What the generator does with it",
+          "body": "Duplicate caption lines collapse to one. Each decision and action is attributed to the speaker who stated it and linked to its timestamp, so the minutes read 'Sarah Chen (10:14) proposed…' instead of losing attribution. Overlap noise stays in the source pane and out of the draft."
+        },
+        {
+          "title": "Why timestamps pay off",
+          "body": "Timestamps are the working advantage here: checking a contested decision takes you straight to the minute it was agreed, which with an hour of captions would otherwise mean scrubbing the recording. Trim speaker turns that were small talk, rename speakers the caption engine misheard, then export."
+        }
+      ]
+    }
+  ]
+}

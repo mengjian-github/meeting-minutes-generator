@@ -1,0 +1,16 @@
+{
+  "name": "Meeting Minutes Generator",
+  "short_name": "Meeting Minutes Generato",
+  "description": "Paste rough notes or import Teams/Zoom VTT or SRT captions and get clean, editable meeting minutes in your browser. Free, no sign-up, nothing leaves your device.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#e8ede7",
+  "theme_color": "#e8ede7",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

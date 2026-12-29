@@ -1,0 +1,41 @@
+{
+  "title": "Cookie Notice — Meeting Minutes Generator",
+  "description": "Meeting Minutes Generator sets no advertising or analytics cookies. What the site stores locally, and how to control it.",
+  "h1": "Cookie notice",
+  "heroText": "This site keeps tracking to a minimum: no advertising cookies, no analytics cookies, no session replay. This notice lists what may be stored on your device and why.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-is-stored",
+      "title": "What may be stored",
+      "body": "The editor may keep small functional values in your browser — for example your interface preference, or a draft kept locally so an accidental refresh does not lose your work. These stay on your device and are never sent anywhere.",
+      "items": [
+        {
+          "title": "What is never used",
+          "body": "No advertising identifiers, no cross-site tracking, no analytics cookies, no session replay in the editor. Your meeting content is never part of anything stored or transmitted."
+        }
+      ]
+    },
+    {
+      "id": "controlling-storage",
+      "title": "Controlling storage",
+      "body": "You can clear site data in your browser settings at any time; the editor keeps working anonymously afterwards, with no account required.",
+      "items": [
+        {
+          "title": "Questions",
+          "body": "Questions about anything stored go through the [contact form](/contact/), and the [privacy policy](/privacy/) describes how everything you paste or open is handled."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookie notice",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Meeting Minutes Generator"
+    },
+    "url": "https://meetingminutesgenerator.com/cookies/"
+  }
+}
