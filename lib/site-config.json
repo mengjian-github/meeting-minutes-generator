@@ -168,6 +168,17 @@
       "copyContractRef": "copy:a7e658c8d771f6a67446a68f9cdd2757e750737b3392b516165f877ca946d011",
       "verdict": "not_applicable",
       "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "role": "about",
+      "title": "About Meeting Minutes Generator — How It Works",
+      "description": "What the tool does, how it turns notes and Teams or Zoom captions into minutes in your browser, who it is for — free, no account, nothing uploaded.",
+      "index": true,
+      "navLabel": "About",
+      "lastModified": "2026-12-29",
+      "canonical": "/about/"
     }
   ],
   "nav": [
@@ -178,6 +189,10 @@
     {
       "label": "Guide",
       "href": "/guide/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
     }
   ],
   "navGroups": [],

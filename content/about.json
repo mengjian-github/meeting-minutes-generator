@@ -1,0 +1,133 @@
+{
+  "title": "About Meeting Minutes Generator — How It Works",
+  "description": "What the tool does, how it turns notes and Teams or Zoom captions into minutes in your browser, who it is for — free, no account, nothing uploaded.",
+  "h1": "About Meeting Minutes Generator",
+  "heroText": "Meeting Minutes Generator is built around a simple working principle: a draft of your minutes should be quick to produce, easy to check against what was actually said, and yours to correct before anyone else reads it.",
+  "ctas": [
+    {
+      "label": "Open the generator",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Read the guide",
+      "href": "/guide/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-is",
+      "title": "What Meeting Minutes Generator is",
+      "body": "Meeting Minutes Generator is a free browser tool that turns rough notes or Teams and Zoom VTT or SRT captions into structured, editable meeting minutes. You can paste text directly into the editor or import a TXT, VTT or SRT file. The result appears as an organized draft rather than a block of rewritten prose, with separate places for attendees, discussion topics, decisions, action items, unresolved questions and formal meeting business. You then work on that draft in the same two-pane workspace: the source stays beside the minutes so you can read what produced a line, change the wording, add context that the text did not state explicitly, or remove something that does not belong.\n\nThe tool is deliberately a starting point for editing, not an automatic publisher. It does not send minutes to attendees, post them to a team channel or decide that a meeting's record is finished. It prepares the structure that usually takes longest to assemble by hand, and leaves approval and sending with the person responsible for the record.",
+      "items": [
+        {
+          "title": "From scattered notes to a working structure",
+          "body": "Handwritten-style notes are often a mixture of attendee names, fragments of discussion, half-finished action phrases and decisions stated only once among unrelated remarks. The generator reads that material for recognizable meeting statements and places them into consistent fields. Instead of beginning with an empty document and hunting through every line yourself, you begin with a draft whose sections can be checked and edited."
+        },
+        {
+          "title": "From caption files to readable minutes",
+          "body": "A caption file preserves the flow of a call, but it is not written for someone reading it later. Speaker turns may be broken into short fragments and repeated as captions refresh. The generator cleans that material before extraction, which makes the draft easier to read while retaining the original text needed for verification."
+        },
+        {
+          "title": "An editable record, not a locked output",
+          "body": "Generated wording is meant to be revised. Correct a name, make a deadline more specific, tighten a decision or combine two related action items in the editor. Your edits belong to the version you export, so you do not have to start over in another document merely to make the minutes sound like your meeting."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How the draft is made",
+      "body": "The generator uses rule-based extraction running entirely in your browser. It is not a cloud AI service, and it does not pass your meeting through a language model hosted on a server. Its reading is based on patterns in meeting language and caption formatting: what a speaker label looks like, how a timestamp is written, which phrases commonly introduce a decision or assignment, and how deadlines and names tend to appear around an action.\n\nFirst, the parser identifies speakers and timestamps where the input supplies them, and caption handling removes duplicate lines. The extraction rules then look through the cleaned text and draft attendees, topics, decisions and actions with owners and deadlines where those details can be identified. It also drafts unresolved questions, and for formal meetings it looks for board motions together with vote outcomes. These are candidate entries for your review, not claims that the tool understood every implication of the conversation.",
+      "items": [
+        {
+          "title": "Parsing speakers and timestamps",
+          "body": "In a caption transcript, timing and attribution are part of the file structure. The parser uses them to connect dialogue with who said it and when. In ordinary notes, timestamps may be absent; the generator still works with the text, but there is no honest timestamp to attach to a note that never contained one."
+        },
+        {
+          "title": "Removing duplicate caption lines",
+          "body": "Live captions commonly repeat an earlier fragment while adding a few more words, or restate the same line as the display updates. Treating every repeat as new discussion would inflate topics and make actions look as though they were raised several times. De-duplicating those caption lines reduces that noise before the extraction rules examine the text."
+        },
+        {
+          "title": "Drafting the sections",
+          "body": "Attendees are assembled from speaker information and recognizable participant references. Topic headings group discussion around subjects. Decision, action, question and motion patterns identify the statements most likely to belong in formal minutes. An owner or deadline is attached only when the surrounding wording supports it; a task mentioned without either can still be recorded with the missing field open for you to complete."
+        },
+        {
+          "title": "Keeping formal business formal",
+          "body": "For a board or committee, a motion is not the same thing as a general decision, and a proposal to vote is not the same thing as a result. The draft therefore gives board motions and their vote outcomes a distinct place. If the text supplies only part of the formal record, only that part is drafted."
+        }
+      ]
+    },
+    {
+      "id": "built-for-checking",
+      "title": "Built to be checked against the source",
+      "body": "The hardest part of trusting automatically prepared minutes is not reading them; it is knowing whether they are right. This workspace is built so that checking is part of the normal workflow rather than a separate exercise with the transcript open in another window.",
+      "items": [
+        {
+          "title": "Every extracted item leads back",
+          "body": "Each extracted item links back to the source line or timestamp that supports it. When a decision, owner or deadline looks surprising, you can return to the underlying statement instead of trying to remember the discussion. That link is also useful when a sentence sounds plausible but was phrased tentatively in the room."
+        },
+        {
+          "title": "Proposals and rejections stay separate",
+          "body": "A suggestion, an alternative that was debated and a statement that was explicitly rejected are not confirmed decisions. The tool keeps proposals and rejected statements separate from confirmed decisions so that a discarded budget idea or an unapproved date is less likely to end up in the record as settled policy. You still review that distinction, because irony, negotiation and informal wording can stretch a rule."
+        },
+        {
+          "title": "Missing facts stay blank",
+          "body": "The generator does not fill gaps to make a minutes template look complete. If an action has no stated owner, a deadline was never agreed, a question received no answer or a vote result is absent from the text, the relevant detail is left blank. Blank fields tell you what to verify; invented details would create new work and new risk."
+        },
+        {
+          "title": "Your corrections remain authoritative",
+          "body": "Source links help you verify, and direct editing lets you resolve what you find. You can rewrite a draft entry to reflect the exact agreement, remove a false positive or complete a blank field after checking another record you are authorized to use. The final document should be the one you are prepared to stand behind, not an untouched machine draft."
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy by architecture, not by promise",
+      "body": "Meeting content is processed on your device only. It is never transmitted to a processing service, logged as part of running the tool or persisted for later retrieval. Because the rules, source-indexing and export preparation run locally, generating minutes does not require a round trip that carries your notes or captions to a remote model.\n\nThere is also no account and no sign-in anywhere in the workflow. You do not create a profile to paste text, and there is no meeting history stored in an online dashboard that someone else with your login could later open. Closing or clearing your work means there is no server-side archive of that meeting maintained by the generator.\n\nThis architecture suits discussions that you would not want pasted into an unfamiliar online service: personnel matters, early budget debates, client commitments or draft board business. It does not remove your own responsibilities. The device you use, the files you import, the people who can see your screen and the place where you save an exported document are still within your control."
+    },
+    {
+      "id": "free-by-design",
+      "title": "Free by design, with the useful outputs included",
+      "body": "The tool runs locally and does not rely on paid AI APIs to process each meeting, so there is no per-generation service cost to recover through a checkout. There is no checkout, no paid API usage and no usage quota standing between you and finishing the minutes you came to prepare.\n\nThe practical deliverables are included at no cost. Real DOCX export produces a Word document you can open, format further and circulate. Print to PDF gives you a fixed-layout version for distribution or archiving. Copy text lets you move the edited minutes into another document or message, and the action-item CSV provides the task list in a form you can open in a spreadsheet and reuse.\n\nExport is the end of the editing step, not a surprise paywall after it. You can inspect the draft, follow its source links, make corrections and produce the file you need without encountering a trial notice or being asked to upgrade to release your own work."
+    },
+    {
+      "id": "who-it-is-for",
+      "title": "Who it is for",
+      "body": "Meeting Minutes Generator is for the person who must send minutes today and already holds the raw material. Typically that is a project coordinator cleaning up notes after a delivery meeting, a team lead turning a call's caption file into decisions and assignments, or a board or committee secretary preparing a structured record from a transcript and notes.\n\nThe common situation is specific: the discussion has ended, people are asking when the minutes will arrive, and the important material is somewhere in text you already possess. You do not need another place to store meetings indefinitely. You need to find what was decided, separate what merely got suggested, identify who is doing what and produce a document whose details you can verify before circulation.\n\nIt is especially useful when confidentiality makes uploading attractive text to a general online service an uncomfortable trade-off, and when the reader of your minutes will expect clean sections rather than a summary paragraph. If you have only a rough list of bullets, the generator can organize what is explicit. If you have a long caption transcript, it can help you get past repeated caption noise and reach the passages that matter.",
+      "items": [
+        {
+          "title": "Project coordinators",
+          "body": "Turn kickoff notes or a project call transcript into topics, scope-related decisions, actions and open questions, then edit the draft into the format your project uses."
+        },
+        {
+          "title": "Team leads",
+          "body": "Produce a concise follow-up record with clear ownership instead of forwarding a long transcript and expecting everyone to find their own commitments."
+        },
+        {
+          "title": "Board and committee secretaries",
+          "body": "Work with motions and vote outcomes in a dedicated structure, check each entry against the source and keep missing formal details visibly incomplete until you can confirm them."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What it does not do",
+      "body": "Being honest about the boundary of the tool is part of making its drafts useful. It does not record a meeting, transcribe audio, join a call as a bot or provide live transcription. It also does not pull captions from Teams or Zoom for you. You supply text that you already have, either by pasting it or importing a supported file.\n\nRule-based reading also has real limits on implicit or very colloquial phrasing. People rarely announce, “Decision:” before agreeing, and they may express agreement through context that a pattern cannot see. A task can be implied by a joke, a role or an earlier conversation. Speakers may correct themselves without stating cleanly that the first version is withdrawn. Sarcasm, abbreviations and references to people only by first name can all mislead extraction.\n\nThe response to uncertainty is restraint: unsure items are left empty or omitted rather than guessed into a polished sentence. That conservative behavior can mean you add something by hand that the rules did not catch. We regard that as a better failure for minutes than a confident sentence about a decision nobody made. Read the draft as a well-organized set of leads from your source, and give it a human review before you send or archive it.",
+      "items": [
+        {
+          "title": "No audio-to-minutes pipeline",
+          "body": "If all you have is a recording, you will need a transcription step elsewhere before this editor can help. No recording upload or automated meeting attendance is hidden behind the text box."
+        },
+        {
+          "title": "No legal or governance approval",
+          "body": "The generator structures text; it does not judge whether a vote satisfied your bylaws, whether a quorum was present or whether your organization can legally adopt a resolution. Those judgments belong to the people responsible for the meeting."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "When you need more detail or a person",
+      "body": "If your main question is practical — how to prepare a transcript, which file format to import, what timestamps survive or why a speaker name or caption line parsed strangely — the [guide](/guide/) covers formats, transcripts and troubleshooting in working detail.\n\nFor a question about how the tool behaves, a problem you can reproduce or feedback about the site itself, use the [contact page](/contact/). Include what you entered in general terms and what happened, but avoid sending confidential meeting content; a small invented example that reproduces the issue is usually far more useful and far safer to share."
+    }
+  ]
+}
