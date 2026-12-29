@@ -6,774 +6,255 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Meeting Minutes Generator — Free, Private, In Your Browser",
-    "description": "Turn rough notes or a Teams transcript into clean meeting minutes right in your browser. Free, no sign-up, nothing uploaded. Decisions, actions and owners, ready to send.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Generator",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "029cc120611dc724d0b1526f9dbfa142a78e24119c56e2f67d0cb9cd99549567",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:ae78f70d6275d9693f5c4dc13ee787564db1683460dc82fd04b78d0bb22b227e",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Meeting Minutes Generator",
-    "description": "Write to Meeting Minutes Generator about a result, a missing feature or privacy. The message form on this page reaches the owner directly.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "acda79518cf088dadeabedab3951419dd70a8d7772668b11683d29bbaaed0e01",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:b12d140abe2cdc35f44a6b165d9aa259c4fa9eb655f7d06ac17da1879006f2f0",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy — Meeting Minutes Generator",
-    "description": "Meeting Minutes Generator processes your notes in your browser. Nothing is uploaded, logged or persisted. Read the short privacy policy.",
-    "index": true,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "03d59ee2534c7dce6c7b445fbdbfdd037e4a3bbf4ed9a98b865ac202732f18dd",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:7766c1d49403a354ceda54bd0afff964aa823675875f0fa0ebdbcf0970780d32",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Use — Meeting Minutes Generator",
-    "description": "Plain terms for Meeting Minutes Generator: free to use, your content stays yours, the service is provided as is. Read the terms of use.",
-    "index": true,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "fb221524b15654fdd324d81a7279a06e5167f245f2590f5a9e0202382a9d58cf",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:c34be5142904363f144e794fa9f65073b545ab1951ba5a2109691ec68cc3a381",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Notice — Meeting Minutes Generator",
-    "description": "Meeting Minutes Generator sets no advertising or analytics cookies. What the site stores locally, and how to control it.",
-    "index": true,
-    "canonical": "/cookies/",
-    "navLabel": "Cookie Notice — Meeting Minutes Generator",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "3b2ced53f071feb85d0bc10229fc43e63f6dc8edcab5874fb02f831764579baa",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:a7e658c8d771f6a67446a68f9cdd2757e750737b3392b516165f877ca946d011",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Meeting Minutes Generator — Free, Private, In Your Browser",
+      "description": "Turn rough notes or a Teams transcript into clean meeting minutes right in your browser. Free, no sign-up, nothing uploaded. Decisions, actions and owners, ready to send.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Generator",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "029cc120611dc724d0b1526f9dbfa142a78e24119c56e2f67d0cb9cd99549567",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:ae78f70d6275d9693f5c4dc13ee787564db1683460dc82fd04b78d0bb22b227e",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Meeting Minutes Generator",
+      "description": "Write to Meeting Minutes Generator about a result, a missing feature or privacy. The message form on this page reaches the owner directly.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "acda79518cf088dadeabedab3951419dd70a8d7772668b11683d29bbaaed0e01",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:b12d140abe2cdc35f44a6b165d9aa259c4fa9eb655f7d06ac17da1879006f2f0",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy — Meeting Minutes Generator",
+      "description": "Meeting Minutes Generator processes your notes in your browser. Nothing is uploaded, logged or persisted. Read the short privacy policy.",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "03d59ee2534c7dce6c7b445fbdbfdd037e4a3bbf4ed9a98b865ac202732f18dd",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:7766c1d49403a354ceda54bd0afff964aa823675875f0fa0ebdbcf0970780d32",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use — Meeting Minutes Generator",
+      "description": "Plain terms for Meeting Minutes Generator: free to use, your content stays yours, the service is provided as is. Read the terms of use.",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "fb221524b15654fdd324d81a7279a06e5167f245f2590f5a9e0202382a9d58cf",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:c34be5142904363f144e794fa9f65073b545ab1951ba5a2109691ec68cc3a381",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Notice — Meeting Minutes Generator",
+      "description": "Meeting Minutes Generator sets no advertising or analytics cookies. What the site stores locally, and how to control it.",
+      "index": true,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Notice — Meeting Minutes Generator",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "3b2ced53f071feb85d0bc10229fc43e63f6dc8edcab5874fb02f831764579baa",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:a7e658c8d771f6a67446a68f9cdd2757e750737b3392b516165f877ca946d011",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    }
+  ],
   "nav": [
-  {
-    "label": "Generator",
-    "href": "/"
-  }
-],
+    {
+      "label": "Generator",
+      "href": "/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#e8ede7",
-  "surface": "#fbfaf5",
-  "text": "#16211e",
-  "accent": "#146b5c",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "",
-  "navigationModel": "",
-  "heroComposition": "",
-  "radiusFamily": "",
-  "buttonGeometry": "",
-  "surfaceTreatment": "",
-  "backgroundTexture": "",
-  "dataDisplay": "",
-  "iconLanguage": "",
-  "sectionSequence": [
-    "what-it-does",
-    "what-it-does",
-    "how-it-works",
-    "worked-example",
-    "limits",
-    "format",
-    "troubleshooting",
-    "transcript-example"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "",
-    "",
-    ""
-  ],
-  "typeScale": 1.25,
-  "headingWeight": 600,
-  "headingCase": "none",
-  "contentMeasure": 68,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#e8ede7",
     "surface": "#fbfaf5",
     "text": "#16211e",
     "accent": "#146b5c",
-    "secondary": "#0f3f38",
-    "gradient": {
-      "angle": 180,
-      "from": "#cfddd6",
-      "to": "#a8c6bd"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "",
+    "navigationModel": "",
+    "heroComposition": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "dataDisplay": "",
+    "iconLanguage": "",
+    "sectionSequence": [
+      "what-it-does",
+      "what-it-does",
+      "how-it-works",
+      "worked-example",
+      "limits",
+      "format",
+      "troubleshooting",
+      "transcript-example"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "",
+      "",
+      ""
+    ],
+    "typeScale": 1.25,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 68,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#e8ede7",
+      "surface": "#fbfaf5",
+      "text": "#16211e",
+      "accent": "#146b5c",
+      "secondary": "#0f3f38",
+      "gradient": {
+        "angle": 180,
+        "from": "#cfddd6",
+        "to": "#a8c6bd"
+      },
+      "font": "'Public Sans', system-ui, sans-serif",
+      "headingFont": "'Chivo', 'Public Sans', system-ui, sans-serif"
     },
-    "font": "'Public Sans', system-ui, sans-serif",
-    "headingFont": "'Chivo', 'Public Sans', system-ui, sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "",
-    "tool": "",
-    "statusStrip": "",
-    "primary": "Primary button (.ss-primary) — a filled button that looks li",
-    "secondary": "Secondary button (.ss-secondary) — a button that looks like",
-    "notReady": "Not-ready (disabled) button: same shape and same #146B5C fil",
-    "upload": "Upload area: #EFEAE0 well, 2px dashed #8A8574 edge, 10px rad",
-    "input": "Text input and textarea (.ss-field-control input and textare",
-    "select": "Select (dropdown): same family and height as the text input,",
-    "slider": "Slider: 6px track in #E1E7E0 with a 1px #6E7F78 edge, 20px #",
-    "cards": "",
-    "steps": ""
-  },
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.05,
-      "section": 1.15
+    "variantDefaults": {
+      "hero": "",
+      "tool": "",
+      "statusStrip": "",
+      "primary": "Primary button (.ss-primary) — a filled button that looks li",
+      "secondary": "Secondary button (.ss-secondary) — a button that looks like",
+      "notReady": "Not-ready (disabled) button: same shape and same #146B5C fil",
+      "upload": "Upload area: #EFEAE0 well, 2px dashed #8A8574 edge, 10px rad",
+      "input": "Text input and textarea (.ss-field-control input and textare",
+      "select": "Select (dropdown): same family and height as the text input,",
+      "slider": "Slider: 6px track in #E1E7E0 with a 1px #6E7F78 edge, 20px #",
+      "cards": "",
+      "steps": ""
     },
-    "displayFloorBoost": 1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.9,
-      "distance": 0.8,
-      "ease": "cubic-bezier(0.25,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Every decision points back to its line.",
-    "lede": "Paste rough notes or a Teams or Zoom caption file and get editable minutes where every decision links back to its source line."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav",
-        "variant": "常规左中右：印记与字标在左，Generator 与 Contact 两链接按约 28px 词距紧随，右端留空（无账号、无"
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.05,
+        "section": 1.15
       },
-      {
-        "type": "stack",
-        "variant": "深青绿舞台场：自页眉连续铺到状态行，只包一行题名、整块象牙对开编辑台与贴台底的活状态行",
-        "children": [
-          {
-            "type": "hero",
-            "variant": "一行紧凑 Chivo 600 纸白题名，贴内容左缘；上方与题名同工具之间都不放导语、眉标、徽章或图片",
-            "emphasis": "lead"
-          },
-          {
-            "type": "tool",
-            "variant": "象牙双面对开账簿编辑台横贯内容宽（2px 深青绿边、14px 圆角）：左页原文井（粘贴框、Choose file 导入井",
-            "emphasis": "lead",
-            "capability": "minutes-generator",
-            "motion": "生成完成时右页条目错峰 60ms 淡入上移 6px；点击旗标左页支持行落下 260ms 高亮带"
-          },
-          {
-            "type": "statusStrip",
-            "variant": "贴台底一行 role=status 活文本：空闲报需要什么输入，运行报阶段与进度，完成报条目数，替换或清空报旧导出已失效",
-            "emphasis": "quiet"
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "第一跨对开页：左页讲它产出什么，右页是归位表",
-        "children": [
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "prose",
-                "source": "what-it-does",
-                "emphasis": "lead"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "table",
-                "variant": "两列归位表：表头下一条 2px 墨线，偶行压一档底色，行等高；手机重排为带标签行卡",
-                "source": "what-it-does",
-                "mobilePresentation": "cards"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "cards",
-        "variant": "六条无框题文行，三列排布（手机单列）：标题在上、一句说明在下，左缘与正文列对齐，无图标砖",
-        "source": "what-it-does"
-      },
-      {
-        "type": "row",
-        "variant": "做法对开页：左页题名与导语粘住，右页五拍步骤",
-        "children": [
-          {
-            "type": "group",
-            "span": 4,
-            "sticky": true,
-            "children": [
-              {
-                "type": "prose",
-                "source": "how-it-works"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 8,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "普通数字与正文同字号、青绿色，标题在上、一句说明在下，不用零填充编号",
-                "source": "how-it-works"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "实例对开页：左页三拍实例，右页一张栏宽原创绘图",
-        "children": [
-          {
-            "type": "group",
-            "span": 8,
-            "children": [
-              {
-                "type": "prose",
-                "source": "worked-example"
-              },
-              {
-                "type": "steps",
-                "variant": "三拍实例，每拍里的原话引用用左缘 3px 青绿旗标条标出",
-                "source": "worked-example"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 4,
-            "children": [
-              {
-                "type": "media",
-                "source": "worked-example"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "边界色带：整组落在下压阶上的诚实边界",
-        "children": [
-          {
-            "type": "group",
-            "span": 12,
-            "children": [
-              {
-                "type": "prose",
-                "source": "limits",
-                "emphasis": "quiet"
-              },
-              {
-                "type": "cards",
-                "variant": "四条诚实边界行，无框无底色，落在 #E1E7E0 平涂色带上，两列排布",
-                "source": "limits"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "格式对开页：三档正式度的对照",
-        "children": [
-          {
-            "type": "group",
-            "span": 4,
-            "children": [
-              {
-                "type": "prose",
-                "source": "format"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 8,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "三档题文行，标题写读者与用途，正文写收什么；两列，第三档跨满",
-                "source": "format"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "故障页：症状与修法成对",
-        "children": [
-          {
-            "type": "group",
-            "span": 12,
-            "children": [
-              {
-                "type": "prose",
-                "source": "troubleshooting"
-              },
-              {
-                "type": "cards",
-                "variant": "症状与修法行：标题点名症状，一句给修法，两列排布",
-                "source": "troubleshooting"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "字幕实例对开页：左页三拍说明，右页栏宽插图",
-        "children": [
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "prose",
-                "source": "transcript-example"
-              },
-              {
-                "type": "steps",
-                "variant": "三拍说明，普通数字与正文同字号青绿",
-                "source": "transcript-example"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "media",
-                "source": "transcript-example"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "actions",
-        "variant": "深青绿平涂收尾带横贯内容宽（14px 圆角）：承载本节冻结标题与段落，唯一一条纸白带下划线的工具动词链接 Generat",
-        "emphasis": "lead"
-      },
-      {
-        "type": "footer"
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.9,
+        "distance": 0.8,
+        "ease": "cubic-bezier(0.25,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "stack",
-          "variant": "深青绿短题带：自页眉铺到表单底，只放一行页题与一张纸白留言表",
-          "children": [
-            {
-              "type": "hero",
-              "variant": "一行紧凑 Chivo 纸白页题 Contact，无导语、无图片",
-              "emphasis": "lead"
-            },
-            {
-              "type": "form",
-              "variant": "纸白留言卡（2px 深青绿边、14px 圆角）：三项标签在上、同族输入、唯一实心 Send message 按钮，按钮右",
-              "capability": "contact-message",
-              "children": [
-                {
-                  "type": "input",
-                  "label": "Your name",
-                  "name": "name",
-                  "placeholder": "Who is writing",
-                  "required": true,
-                  "inputType": "text"
-                },
-                {
-                  "type": "input",
-                  "label": "Your email",
-                  "name": "email",
-                  "placeholder": "you@example.com",
-                  "required": true,
-                  "inputType": "email"
-                },
-                {
-                  "type": "textarea",
-                  "label": "What went wrong or what you need",
-                  "name": "message",
-                  "placeholder": "Paste the notes you used and what you expected instead",
-                  "required": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "对开：左页说明写什么，右页四类来信",
-          "children": [
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "what-to-write",
-                  "emphasis": "lead"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "四类来信的无框题文行，两列排布",
-                  "source": "what-to-write"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "下压阶色带：来信要带什么与帮不了的边界",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "what-to-include"
-                },
-                {
-                  "type": "cards",
-                  "variant": "一条边界说明行，整组落在 #E1E7E0 平涂色带上，无框",
-                  "source": "what-to-include"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "actions",
-          "variant": "深青绿收尾带，唯一一条纸白带下划线链接 Open the editor 指向 /",
-          "emphasis": "quiet"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Every decision points back to its line.",
+      "lede": "Paste rough notes or a Teams or Zoom caption file and get editable minutes where every decision links back to its source line."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "stack",
-          "variant": "深青绿短题带，只放一行页题",
-          "children": [
-            {
-              "type": "hero",
-              "variant": "一行紧凑 Chivo 纸白页题，无导语无图片",
-              "emphasis": "lead"
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "法律页对开：正文 8 栏，页边 4 栏粘住",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "what-we-process"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 4,
-              "sticky": true,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "页边注栏，落在下压阶 #E1E7E0 上，无框",
-                  "source": "accounts",
-                  "emphasis": "quiet"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "actions",
-          "variant": "深青绿收尾带，唯一一条纸白带下划线链接 Open the editor 指向 /",
-          "emphasis": "quiet"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "stack",
-          "variant": "深青绿短题带，只放一行页题",
-          "children": [
-            {
-              "type": "hero",
-              "variant": "一行紧凑 Chivo 纸白页题，无导语无图片",
-              "emphasis": "lead"
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "法律页对开：正文 8 栏，页边 4 栏粘住",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "your-content"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 4,
-              "sticky": true,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "页边注栏，落在下压阶 #E1E7E0 上，无框",
-                  "source": "service",
-                  "emphasis": "quiet"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "actions",
-          "variant": "深青绿收尾带，唯一一条纸白带下划线链接 Open the editor 指向 /",
-          "emphasis": "quiet"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "stack",
-          "variant": "深青绿短题带，只放一行页题",
-          "children": [
-            {
-              "type": "hero",
-              "variant": "一行紧凑 Chivo 纸白页题，无导语无图片",
-              "emphasis": "lead"
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "法律页对开：正文 8 栏，页边 4 栏粘住",
-          "children": [
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "what-is-stored"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 4,
-              "sticky": true,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "页边注栏，落在下压阶 #E1E7E0 上，无框",
-                  "source": "controlling-storage",
-                  "emphasis": "quiet"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "actions",
-          "variant": "深青绿收尾带，唯一一条纸白带下划线链接 Open the editor 指向 /",
-          "emphasis": "quiet"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -1008,333 +489,876 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "stack",
+            "variant": "深青绿短题带：自页眉铺到表单底，只放一行页题与一张纸白留言表",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "一行紧凑 Chivo 纸白页题 Contact，无导语、无图片",
+                "emphasis": "lead"
+              },
+              {
+                "type": "form",
+                "variant": "纸白留言卡（2px 深青绿边、14px 圆角）：三项标签在上、同族输入、唯一实心 Send message 按钮，按钮右",
+                "capability": "contact-message",
+                "children": [
+                  {
+                    "type": "input",
+                    "label": "Your name",
+                    "name": "name",
+                    "placeholder": "Who is writing",
+                    "required": true,
+                    "inputType": "text"
+                  },
+                  {
+                    "type": "input",
+                    "label": "Your email",
+                    "name": "email",
+                    "placeholder": "you@example.com",
+                    "required": true,
+                    "inputType": "email"
+                  },
+                  {
+                    "type": "textarea",
+                    "label": "What went wrong or what you need",
+                    "name": "message",
+                    "placeholder": "Paste the notes you used and what you expected instead",
+                    "required": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "对开：左页说明写什么，右页四类来信",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "what-to-write",
+                    "emphasis": "lead"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "四类来信的无框题文行，两列排布",
+                    "source": "what-to-write"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "下压阶色带：来信要带什么与帮不了的边界",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "what-to-include"
+                  },
+                  {
+                    "type": "cards",
+                    "variant": "一条边界说明行，整组落在 #E1E7E0 平涂色带上，无框",
+                    "source": "what-to-include"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "深青绿收尾带，唯一一条纸白带下划线链接 Open the editor 指向 /",
+            "emphasis": "quiet"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "stack",
+            "variant": "深青绿短题带，只放一行页题",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "一行紧凑 Chivo 纸白页题，无导语无图片",
+                "emphasis": "lead"
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "法律页对开：正文 8 栏，页边 4 栏粘住",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "what-we-process"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 4,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "页边注栏，落在下压阶 #E1E7E0 上，无框",
+                    "source": "accounts",
+                    "emphasis": "quiet"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "深青绿收尾带，唯一一条纸白带下划线链接 Open the editor 指向 /",
+            "emphasis": "quiet"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "stack",
+            "variant": "深青绿短题带，只放一行页题",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "一行紧凑 Chivo 纸白页题，无导语无图片",
+                "emphasis": "lead"
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "法律页对开：正文 8 栏，页边 4 栏粘住",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "your-content"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 4,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "页边注栏，落在下压阶 #E1E7E0 上，无框",
+                    "source": "service",
+                    "emphasis": "quiet"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "深青绿收尾带，唯一一条纸白带下划线链接 Open the editor 指向 /",
+            "emphasis": "quiet"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "stack",
+            "variant": "深青绿短题带，只放一行页题",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "一行紧凑 Chivo 纸白页题，无导语无图片",
+                "emphasis": "lead"
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "法律页对开：正文 8 栏，页边 4 栏粘住",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "what-is-stored"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 4,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "页边注栏，落在下压阶 #E1E7E0 上，无框",
+                    "source": "controlling-storage",
+                    "emphasis": "quiet"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "深青绿收尾带，唯一一条纸白带下划线链接 Open the editor 指向 /",
+            "emphasis": "quiet"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "常规左中右：印记与字标在左，Generator 与 Contact 两链接按约 28px 词距紧随，右端留空（无账号、无"
+          },
+          {
+            "type": "stack",
+            "variant": "深青绿舞台场：自页眉连续铺到状态行，只包一行题名、整块象牙对开编辑台与贴台底的活状态行",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "一行紧凑 Chivo 600 纸白题名，贴内容左缘；上方与题名同工具之间都不放导语、眉标、徽章或图片",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "象牙双面对开账簿编辑台横贯内容宽（2px 深青绿边、14px 圆角）：左页原文井（粘贴框、Choose file 导入井",
+                "emphasis": "lead",
+                "capability": "minutes-generator",
+                "motion": "生成完成时右页条目错峰 60ms 淡入上移 6px；点击旗标左页支持行落下 260ms 高亮带"
+              },
+              {
+                "type": "statusStrip",
+                "variant": "贴台底一行 role=status 活文本：空闲报需要什么输入，运行报阶段与进度，完成报条目数，替换或清空报旧导出已失效",
+                "emphasis": "quiet"
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "第一跨对开页：左页讲它产出什么，右页是归位表",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "what-it-does",
+                    "emphasis": "lead"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "table",
+                    "variant": "两列归位表：表头下一条 2px 墨线，偶行压一档底色，行等高；手机重排为带标签行卡",
+                    "source": "what-it-does",
+                    "mobilePresentation": "cards"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "variant": "六条无框题文行，三列排布（手机单列）：标题在上、一句说明在下，左缘与正文列对齐，无图标砖",
+            "source": "what-it-does"
+          },
+          {
+            "type": "row",
+            "variant": "做法对开页：左页题名与导语粘住，右页五拍步骤",
+            "children": [
+              {
+                "type": "group",
+                "span": 4,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "how-it-works"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "普通数字与正文同字号、青绿色，标题在上、一句说明在下，不用零填充编号",
+                    "source": "how-it-works"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "实例对开页：左页三拍实例，右页一张栏宽原创绘图",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "worked-example"
+                  },
+                  {
+                    "type": "steps",
+                    "variant": "三拍实例，每拍里的原话引用用左缘 3px 青绿旗标条标出",
+                    "source": "worked-example"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "media",
+                    "source": "worked-example"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "边界色带：整组落在下压阶上的诚实边界",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "limits",
+                    "emphasis": "quiet"
+                  },
+                  {
+                    "type": "cards",
+                    "variant": "四条诚实边界行，无框无底色，落在 #E1E7E0 平涂色带上，两列排布",
+                    "source": "limits"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "格式对开页：三档正式度的对照",
+            "children": [
+              {
+                "type": "group",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "format"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "三档题文行，标题写读者与用途，正文写收什么；两列，第三档跨满",
+                    "source": "format"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "故障页：症状与修法成对",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "troubleshooting"
+                  },
+                  {
+                    "type": "cards",
+                    "variant": "症状与修法行：标题点名症状，一句给修法，两列排布",
+                    "source": "troubleshooting"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "字幕实例对开页：左页三拍说明，右页栏宽插图",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "transcript-example"
+                  },
+                  {
+                    "type": "steps",
+                    "variant": "三拍说明，普通数字与正文同字号青绿",
+                    "source": "transcript-example"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "media",
+                    "source": "transcript-example"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "深青绿平涂收尾带横贯内容宽（14px 圆角）：承载本节冻结标题与段落，唯一一条纸白带下划线的工具动词链接 Generat",
+            "emphasis": "lead"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [
-  {
-    "id": "contact-message",
-    "title": "Send the owner a message from the contact page",
-    "summary": "Normalises the name, email and message typed into the contact form (trim, collapse stray whitespace, strip any HTML the visitor pasted) before the site's message form delivers it, and reports delivery state back to the visitor.",
-    "operation": "text-transform",
-    "params": {
-      "pipeline": [
-        "trim",
-        "collapse-whitespace",
-        "strip-html"
-      ],
-      "sourceInput": "message"
-    },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The contact message is the only text this site sends anywhere; meeting notes pasted into the editor are never part of it.",
-    "inputs": [
-      {
-        "id": "name",
-        "kind": "text",
-        "label": "Your name",
-        "required": true
-      },
-      {
-        "id": "email",
-        "kind": "text",
-        "label": "Your email",
-        "required": true
-      },
-      {
-        "id": "message",
-        "kind": "text",
-        "label": "What went wrong or what you need",
-        "required": true
-      }
-    ],
-    "outputs": [
-      {
-        "kind": "text",
-        "label": "Delivery confirmation line under the form"
-      }
-    ],
-    "states": {
-      "idle": "Form empty, status line reads that the message goes straight to the owner.",
-      "working": "Status line says the message is being sent; the Send button keeps its shape and",
-      "success": "Status line confirms the message was sent and that a reply usually follows when",
-      "error": "Status line names what was missing or that sending failed, keeps every typed word, and invites a retry.",
-      "empty": "No field filled: the status line points at the first empty field instead of sending."
-    },
-    "validation": [
-      {
-        "id": "email-shape",
-        "rule": "A non-empty value containing @ and a dot after it",
-        "message": "Add an email address a reply can reach."
-      },
-      {
-        "id": "message-present",
-        "rule": "Message is not empty after trimming",
-        "message": "Write a line about what happened so it can be fixed."
-      }
-    ],
-    "limits": {
-      "maxInputBytes": 16384,
-      "notes": "Plain text only; the message is capped at 8,000 characters."
-    },
-    "telemetry": [
-      "contact-submit-attempt",
-      "contact-submit-result"
-    ]
-  }
-],
-  "toolSpecs": [
-  {
-    "id": "minutes-generator",
-    "title": "Meeting Minutes Generator",
-    "jtbd": "Turn pasted rough notes or an imported Teams transcript or Zoom VTT/SRT caption text into editable, structured draft minutes — meeting details, attendees, topics, confirmed decisions, rejected proposals and negations kept apart, unresolved",
-    "inputs": [
-      {
-        "id": "notes",
-        "kind": "text",
-        "label": "Rough notes or transcript",
-        "placeholder": "Paste rough notes, a Teams transcript or VTT/SRT captions here, or import a TXT, VTT or SRT file",
-        "required": true,
-        "multiline": true,
-        "typical": {
-          "kind": "text",
-          "profile": "from three shorthand lines to a 50,000-character meeting transcript; UTF-8 text, VTT or SRT",
-          "content": "English meeting shorthand or a transcript with optional speaker labels and timestamps"
-        }
-      },
-      {
-        "id": "meeting-date",
-        "kind": "text",
-        "label": "Meeting date (optional)",
-        "placeholder": "2026-05-08",
-        "typical": {
-          "kind": "text",
-          "profile": "only needed when a relative deadline such as Friday should be resolved to a date",
-          "content": "the calendar date of the meeting"
-        }
-      }
-    ],
-    "output": {
-      "label": "Draft minutes in the right pane",
-      "description": "Editable sections on the right: meeting details, attendees, topics, confirmed decisions, rejected proposals and negations, unresolved questions, actions with owner and deadline, and board motions with"
-    },
-    "acceptance": [
-      {
-        "id": "three-lines-one-decision-one-act",
-        "given": {
-          "notes": "Maya will send the draft by Friday.\nBudget not approved.\nDecision: move kickoff to Monday."
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "move kickoff to Monday"
-          },
-          {
-            "kind": "contains",
-            "value": "Maya"
-          },
-          {
-            "kind": "contains",
-            "value": "Friday"
-          },
-          {
-            "kind": "contains",
-            "value": "Budget not approved"
-          },
-          {
-            "kind": "not-contains",
-            "value": "Budget approved"
-          },
-          {
-            "kind": "non-empty"
-          }
-        ]
-      },
-      {
-        "id": "vtt-captions-with-duplicates-and",
-        "given": {
-          "notes": "WEBVTT\n\n00:00:01.000 --> 00:00:03.000\nSarah Chen: Decision: ship on 12 May\n\n00:00:02.000 --> 00:00:04.000\nSarah Chen: Decision: ship on 12 May\n\n00:00:05.000 --> 00:00:07.000\nSarah Chen: Maya will send the draft by Friday\n"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Sarah Chen"
-          },
-          {
-            "kind": "contains",
-            "value": "12 May"
-          },
-          {
-            "kind": "contains",
-            "value": "Friday"
-          },
-          {
-            "kind": "contains",
-            "value": "00:00"
-          }
-        ]
-      },
-      {
-        "id": "empty-input-is-an-error",
-        "given": {
-          "notes": ""
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Paste"
-          }
+    {
+      "id": "contact-message",
+      "title": "Send the owner a message from the contact page",
+      "summary": "Normalises the name, email and message typed into the contact form (trim, collapse stray whitespace, strip any HTML the visitor pasted) before the site's message form delivers it, and reports delivery state back to the visitor.",
+      "operation": "text-transform",
+      "params": {
+        "pipeline": [
+          "trim",
+          "collapse-whitespace",
+          "strip-html"
         ],
-        "expectedState": "error"
-      }
+        "sourceInput": "message"
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The contact message is the only text this site sends anywhere; meeting notes pasted into the editor are never part of it.",
+      "inputs": [
+        {
+          "id": "name",
+          "kind": "text",
+          "label": "Your name",
+          "required": true
+        },
+        {
+          "id": "email",
+          "kind": "text",
+          "label": "Your email",
+          "required": true
+        },
+        {
+          "id": "message",
+          "kind": "text",
+          "label": "What went wrong or what you need",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "text",
+          "label": "Delivery confirmation line under the form"
+        }
+      ],
+      "states": {
+        "idle": "Form empty, status line reads that the message goes straight to the owner.",
+        "working": "Status line says the message is being sent; the Send button keeps its shape and",
+        "success": "Status line confirms the message was sent and that a reply usually follows when",
+        "error": "Status line names what was missing or that sending failed, keeps every typed word, and invites a retry.",
+        "empty": "No field filled: the status line points at the first empty field instead of sending."
+      },
+      "validation": [
+        {
+          "id": "email-shape",
+          "rule": "A non-empty value containing @ and a dot after it",
+          "message": "Add an email address a reply can reach."
+        },
+        {
+          "id": "message-present",
+          "rule": "Message is not empty after trimming",
+          "message": "Write a line about what happened so it can be fixed."
+        }
+      ],
+      "limits": {
+        "maxInputBytes": 16384,
+        "notes": "Plain text only; the message is capped at 8,000 characters."
+      },
+      "telemetry": [
+        "contact-submit-attempt",
+        "contact-submit-result"
+      ]
+    }
+  ],
+  "toolSpecs": [
+    {
+      "id": "minutes-generator",
+      "title": "Meeting Minutes Generator",
+      "jtbd": "Turn pasted rough notes or an imported Teams transcript or Zoom VTT/SRT caption text into editable, structured draft minutes — meeting details, attendees, topics, confirmed decisions, rejected proposals and negations kept apart, unresolved",
+      "inputs": [
+        {
+          "id": "notes",
+          "kind": "text",
+          "label": "Rough notes or transcript",
+          "placeholder": "Paste rough notes, a Teams transcript or VTT/SRT captions here, or import a TXT, VTT or SRT file",
+          "required": true,
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "from three shorthand lines to a 50,000-character meeting transcript; UTF-8 text, VTT or SRT",
+            "content": "English meeting shorthand or a transcript with optional speaker labels and timestamps"
+          }
+        },
+        {
+          "id": "meeting-date",
+          "kind": "text",
+          "label": "Meeting date (optional)",
+          "placeholder": "2026-05-08",
+          "typical": {
+            "kind": "text",
+            "profile": "only needed when a relative deadline such as Friday should be resolved to a date",
+            "content": "the calendar date of the meeting"
+          }
+        }
+      ],
+      "output": {
+        "label": "Draft minutes in the right pane",
+        "description": "Editable sections on the right: meeting details, attendees, topics, confirmed decisions, rejected proposals and negations, unresolved questions, actions with owner and deadline, and board motions with"
+      },
+      "acceptance": [
+        {
+          "id": "three-lines-one-decision-one-act",
+          "given": {
+            "notes": "Maya will send the draft by Friday.\nBudget not approved.\nDecision: move kickoff to Monday."
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "move kickoff to Monday"
+            },
+            {
+              "kind": "contains",
+              "value": "Maya"
+            },
+            {
+              "kind": "contains",
+              "value": "Friday"
+            },
+            {
+              "kind": "contains",
+              "value": "Budget not approved"
+            },
+            {
+              "kind": "not-contains",
+              "value": "Budget approved"
+            },
+            {
+              "kind": "non-empty"
+            }
+          ]
+        },
+        {
+          "id": "vtt-captions-with-duplicates-and",
+          "given": {
+            "notes": "WEBVTT\n\n00:00:01.000 --> 00:00:03.000\nSarah Chen: Decision: ship on 12 May\n\n00:00:02.000 --> 00:00:04.000\nSarah Chen: Decision: ship on 12 May\n\n00:00:05.000 --> 00:00:07.000\nSarah Chen: Maya will send the draft by Friday\n"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Sarah Chen"
+            },
+            {
+              "kind": "contains",
+              "value": "12 May"
+            },
+            {
+              "kind": "contains",
+              "value": "Friday"
+            },
+            {
+              "kind": "contains",
+              "value": "00:00"
+            }
+          ]
+        },
+        {
+          "id": "empty-input-is-an-error",
+          "given": {
+            "notes": ""
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Paste"
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Parsing, extraction, source indexing, editing and DOCX/CSV generation all run in the visitor's browser with no network request carrying meeting text; nothing is stored beyond the open tab, and closing"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "text-transform",
+      "file-transform"
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Parsing, extraction, source indexing, editing and DOCX/CSV generation all run in the visitor's browser with no network request carrying meeting text; nothing is stored beyond the open tab, and closing"
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["text-transform","file-transform"],"requiresAuth":false,"requiresBilling":false},
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "ca1ac5a37f9f6cf756a3fcf6ef296b0a1379950b09a3ca9167d3416f6481a19f",
   "assetPlan": [
-  {
-    "path": "/images/entities/row-decision.svg",
-    "subject": "Decision: move kickoff to Monday",
-    "purpose": "",
-    "alt": "Decision: move kickoff to Monday",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "row-decision",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/row-negation.svg",
-    "subject": "Budget not approved",
-    "purpose": "",
-    "alt": "Budget not approved",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "row-negation",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/row-action.svg",
-    "subject": "Maya will send the draft by Friday",
-    "purpose": "",
-    "alt": "Maya will send the draft by Friday",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "row-action",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/row-question.svg",
-    "subject": "Should we revisit the vendor cap?",
-    "purpose": "",
-    "alt": "Should we revisit the vendor cap?",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "row-question",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/row-blank.svg",
-    "subject": "No date or owner named",
-    "purpose": "",
-    "alt": "No date or owner named",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "row-blank",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/entities/row-decision.svg",
+      "subject": "Decision: move kickoff to Monday",
+      "purpose": "",
+      "alt": "Decision: move kickoff to Monday",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "row-decision",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/row-negation.svg",
+      "subject": "Budget not approved",
+      "purpose": "",
+      "alt": "Budget not approved",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "row-negation",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/row-action.svg",
+      "subject": "Maya will send the draft by Friday",
+      "purpose": "",
+      "alt": "Maya will send the draft by Friday",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "row-action",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/row-question.svg",
+      "subject": "Should we revisit the vendor cap?",
+      "purpose": "",
+      "alt": "Should we revisit the vendor cap?",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "row-question",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/row-blank.svg",
+      "subject": "No date or owner named",
+      "purpose": "",
+      "alt": "No date or owner named",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "row-blank",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#E8EDE7;--surface:#FBFAF5;--surface-alt:#EFEAE0;--pressed:#E1E7E0;--text:#16211E;--text-soft:#3F5C56;--accent:#146B5C;--accent-hover:#0E5245;--accent-active:#0B4438;--on-accent:#FFFFFF;--field:#0F3F38;--field-text:#F4F5EF;--edge:#6E7F78;--well-border:#8A8574;--radius:14px;--radius-inner:10px;--radius-control:9px;}\nhtml{background-color:var(--background);}\nbody{background-color:var(--background);color:var(--text);font-family:'Public Sans',system-ui,sans-serif;font-size:17px;line-height:1.62;}\nh1,h2,h3,h4,.ss-wordmark{font-family:'Chivo',system-ui,sans-serif;font-weight:600;letter-spacing:-0.015em;line-height:1.18;color:var(--text);}\n.ss-header,.ss-hero{background-color:var(--field);color:var(--field-text);}\n.ss-header a,.ss-hero h1{color:var(--field-text);}\n.ss-header a:hover{text-decoration:underline;text-underline-offset:4px;}\n.ss-hero h1{font-size:clamp(26px,2.4vw,34px);}\n.ss-hero-intro{color:var(--text);}\na{color:var(--accent);text-underline-offset:3px;}\na:hover{color:var(--accent-hover);}\na:focus-visible,button:focus-visible,summary:focus-visible,.ss-primary:focus-visible,.ss-secondary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}\n.ss-hero a:focus-visible,.ss-header a:focus-visible,.ss-actions a:focus-visible{outline-color:var(--field-text);}\n.ss-tool{background-color:var(--surface);color:var(--text);border:2px solid var(--field);border-radius:var(--radius);}\n.ss-tool-part{background-color:var(--surface);}\n.ss-tool-part--source{background-color:var(--surface-alt);border-radius:var(--radius-inner);}\n.ss-tool-more summary{cursor:pointer;min-height:44px;font-weight:600;color:var(--text-soft);}\n.ss-primary{min-height:48px;padding:0 22px;border:2px solid var(--accent);border-radius:var(--radius-control);background-color:var(--accent);color:var(--on-accent);font-family:'Public Sans',system-ui,sans-serif;font-weight:600;font-size:16px;line-height:1;cursor:pointer;transition:background-color .15s ease,border-color .15s ease,transform .1s ease;}\n.ss-primary:hover{background-color:var(--accent-hover);border-color:var(--accent-hover);}\n.ss-primary:active{background-color:var(--accent-active);border-color:var(--accent-active);transform:translateY(1px);}\n.ss-primary:disabled,.ss-primary[aria-disabled=\"true\"]{background-color:var(--accent);border-color:var(--accent);color:var(--on-accent);opacity:.42;cursor:not-allowed;transform:none;}\n.ss-secondary{min-height:46px;padding:0 18px;border:2px solid var(--field);border-radius:var(--radius-control);background-color:var(--surface);color:var(--text);font-family:'Public Sans',system-ui,sans-serif;font-weight:600;font-size:15px;line-height:1;cursor:pointer;transition:background-color .15s ease,border-color .15s ease;}\n.ss-secondary:hover{background-color:var(--surface-alt);}\n.ss-secondary:active{background-color:var(--pressed);}\n.ss-secondary:disabled,.ss-secondary[aria-disabled=\"true\"]{border-color:#9FB0A8;color:#5E6E67;background-color:var(--surface);cursor:not-allowed;}\n.ss-drop{background-color:var(--surface-alt);border:2px dashed var(--well-border);border-radius:var(--radius-inner);padding:16px;min-height:96px;transition:border-color .15s ease,background-color .15s ease;}\n.ss-drop:hover{border-color:var(--field);background-color:#F5F1E7;}\n.ss-drop.is-dragover,.ss-drop[data-dragover=\"true\"]{border-color:var(--accent);background-color:#E7EFEA;}\n.ss-field-label{font-weight:600;color:var(--text);}\n.ss-field-control{position:relative;}\n.ss-field-control input[type=\"text\"],.ss-field-control input[type=\"email\"],.ss-field-control input[type=\"search\"],.ss-field-control input[type=\"number\"],.ss-field-control textarea,.ss-field-control select{width:100%;box-sizing:border-box;min-height:48px;padding:10px 12px;background-color:#FFFFFF;border:2px solid var(--edge);border-radius:var(--radius-control);color:var(--text);font-family:'Public Sans',system-ui,sans-serif;font-size:16px;line-height:1.5;transition:border-color .15s ease,background-color .15s ease;}\n.ss-field-control textarea{min-height:128px;line-height:1.6;}\n.ss-field-control input:hover,.ss-field-control textarea:hover,.ss-field-control select:hover{border-color:var(--field);}\n.ss-field-control input:focus-visible,.ss-field-control textarea:focus-visible,.ss-field-control select:focus-visible{outline:3px solid var(--accent);outline-offset:1px;border-color:var(--accent);}\n.ss-field-control input:disabled,.ss-field-control textarea:disabled,.ss-field-control select:disabled{background-color:var(--surface-alt);color:#5E6E67;border-color:#9FB0A8;cursor:not-allowed;}\n.ss-field-control select{appearance:none;-webkit-appearance:none;padding-right:40px;}\n.ss-field-control--select::after{content:\"\";position:absolute;right:16px;top:calc(50% - 4px);width:9px;height:9px;border-right:2px solid var(--text);border-bottom:2px solid var(--text);transform:rotate(45deg);pointer-events:none;}\n.ss-field-control input[type=\"range\"]{-webkit-appearance:none;appearance:none;width:100%;height:6px;padding:0;border-radius:999px;background-color:var(--pressed);border:1px solid var(--edge);}\n.ss-field-control input[type=\"range\"]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background-color:var(--surface);border:2px solid var(--accent);cursor:pointer;}\n.ss-field-control input[type=\"range\"]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background-color:var(--surface);border:2px solid var(--accent);cursor:pointer;}\n.ss-flag{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--accent);font-weight:600;font-variant-numeric:tabular-nums;}\n.ss-flag::before{content:\"\";width:3px;height:18px;border-radius:2px;background-color:var(--accent);}\na.ss-flag:hover{color:var(--accent-hover);}\na.ss-flag[data-edited=\"true\"]{color:var(--text-soft);}\na.ss-flag[data-edited=\"true\"]::before{background-color:transparent;border:2px solid var(--text-soft);width:7px;}\n.ss-source-hit{transition:background-color .26s cubic-bezier(0.25,0,0.2,1),color .26s ease;}\n.ss-source-hit[data-active=\"true\"]{background-color:var(--accent);color:var(--on-accent);border-radius:6px;}\n.ss-status{color:var(--text-soft);font-variant-numeric:tabular-nums;}\n.ss-status[data-tone=\"success\"]{color:var(--accent);font-weight:600;}\n.ss-status[data-tone=\"error\"]{color:#8F1D2C;font-weight:600;}\n.ss-status[data-tone=\"stale\"]{color:#8A5A00;font-weight:600;}\n.ss-item{font-size:16px;line-height:1.55;}\n@keyframes itemIn{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}\n[data-state=\"success\"] .ss-item{animation:itemIn .22s cubic-bezier(0.25,0,0.2,1) both;}\n[data-state=\"success\"] .ss-item:nth-child(2){animation-delay:.06s;}\n[data-state=\"success\"] .ss-item:nth-child(3){animation-delay:.12s;}\n.ss-band{background-color:var(--pressed);border-radius:var(--radius);}\n.ss-actions{background-color:var(--field);color:var(--field-text);border-radius:var(--radius);}\n.ss-actions a{color:var(--field-text);font-weight:600;}\n.ss-footer{background-color:var(--field);color:var(--field-text);}\n.ss-footer a{color:var(--field-text);}\n.ss-data{font-variant-numeric:tabular-nums;}\n@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important;}}\n@media print{.ss-header,.ss-hero,.ss-actions,.ss-footer{display:none;}}",
-  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "contact-message",
-    "minutes-generator"
+    "executableCapabilityIds": [
+      "contact-message",
+      "minutes-generator"
+    ],
+    "authE2E": true,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Chivo:wght@400;700&display=swap"
   ],
-  "authE2E": true,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Chivo:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Tool",
-    "links": [
-      {
-        "label": "Generator",
-        "href": "/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Trust",
-    "links": [
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookies",
-        "href": "/cookies/"
-      }
-    ]
+    {
+      "title": "Tool",
+      "links": [
+        {
+          "label": "Generator",
+          "href": "/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Trust",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Meeting Minutes Generator is an independent tool run by its owner and is not affiliated with Zoom, Microsoft or Otter. It is a minutes writer rather than a recorder: extraction is rule-based and local, missing facts stay blank, and nothing here is legal or governance advice.",
+  "analyticsTags": {
+    "ga4": "G-WYH4LJJCTT",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "meetingminutesgenerator.com"
+    }
   }
-],
-  "footerNote": "Meeting Minutes Generator is an independent tool run by its owner and is not affiliated with Zoom, Microsoft or Otter. It is a minutes writer rather than a recorder: extraction is rule-based and local, missing facts stay blank, and nothing here is legal or governance advice."
 }

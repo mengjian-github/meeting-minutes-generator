@@ -158,6 +158,14 @@ export type SiteConfig = {
   navIcons?: Record<string, { d: string; filled: boolean }>;
   /** @deprecated As navIcons. */
   sectionIcons?: Record<string, { d: string; filled: boolean }>;
+  /** Owner's analytics tags, rendered in production only by AnalyticsLoader. */
+  analyticsTags?: {
+    ga4?: string;
+    gtm?: string;
+    clarity?: string;
+    cloudflare?: string;
+    plausible?: { src?: string; domain?: string };
+  };
   design: {
     background: string;
     surface: string;

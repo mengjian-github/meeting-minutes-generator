@@ -207,6 +207,10 @@ export default {
       const { handleContact } = await import("./backend/contact.mjs");
       return handleContact(request, env);
     }
+    if (url.pathname === "/api/_site/events") {
+      const { handleEvents } = await import("./backend/events.mjs");
+      return handleEvents(request, env);
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
