@@ -21,6 +21,11 @@
       ]
     },
     {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as which format was opened and whether it succeeded), never the file's name or contents."
+    },
+    {
       "id": "accounts",
       "title": "Accounts and tracking",
       "body": "No account required: the tool works anonymously from the first screen, so there is no sign-up data to store. The site sets no advertising or analytics tracking cookies; see the [cookie notice](/cookies/) for the small amount the site may store locally.",

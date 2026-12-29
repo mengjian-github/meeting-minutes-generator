@@ -1,54 +1,79 @@
-// The words the site's own code writes, in every language the site serves.
-//
-// Page copy lives in content/*.json. Everything else a visitor reads comes
-// from here: a tool's labels, buttons, placeholders, progress and result
-// states, error messages and their fixes, aria-labels, the header's and the
-// footer's own words. A component never writes a sentence inline.
-//
-// How a page uses it: the page (a server component) knows its language
-// (the resolved locale's code, or siteConfig.language) and passes
-// `uiStringsFor(language)` to its "use client" tool as a prop; the tool
-// renders `t.someKey`. This module imports nothing, so a client component
-// that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
+// Every word the site's own code writes for a visitor lives here, by key.
+// Pages pass `uiStringsFor(language)` to client components as props; a client
+// component never imports lib/site-config.
+export const en = {
+  // Tool: labels and fields
+  notesLabel: "Meeting notes or transcript",
+  notesPlaceholder: "Paste rough notes, or a Teams transcript, or VTT/SRT captions…",
+  dateLabel: "Meeting date (optional)",
+  fileLabel: "Import a transcript file",
+  fileHint: "TXT, VTT or SRT, up to a few MB",
+  chooseFile: "Choose file",
+  sampleButton: "Try a sample meeting",
+  sampleLoaded: "Sample meeting loaded. Press “Draft meeting minutes” to see the result.",
+  clearButton: "Clear notes",
+  // Primary action states
+  primaryReady: "Draft meeting minutes",
+  primaryNotReady: "Paste notes to start",
+  primaryWorking: "Reading your notes…",
+  // Errors
+  errorEmpty: "Paste your meeting notes or import a transcript first — empty input cannot produce minutes.",
+  errorFile: "That file could not be read. Use a UTF-8 TXT, VTT or SRT file.",
+  errorTooBig: "That file is too large to read here. Import a smaller transcript or paste the text.",
+  // Result
+  resultTitle: "Draft minutes",
+  resultReady: "Draft ready. Check each item against its source, edit anything, then export.",
+  resultEmptyHint: "Your minutes appear here once you press the button.",
+  attendees: "Attendees",
+  attendeesEmpty: "No speakers could be read from the notes — add names before sending.",
+  topics: "Topics",
+  decisions: "Decisions",
+  actions: "Action items",
+  questions: "Unresolved questions",
+  motions: "Motions and votes",
+  rejected: "Rejected or not agreed",
+  noItems: "None found in the text.",
+  ownerLabel: "Owner",
+  deadlineLabel: "Deadline",
+  voteLabel: "Vote",
+  sourceLine: "Source: line",
+  sourceTime: "at",
+  statsLine: "Read {turns} speaker turns · {words} words",
+  duplicatesLine: "{n} duplicate caption lines collapsed",
+  // Editing and export
+  editHint: "Click any line in the draft to edit it; edits carry through to every export.",
+  exportDocx: "Download Word (.docx)",
+  exportCsv: "Download actions CSV",
+  exportMarkdown: "Download Markdown",
+  copyText: "Copy plain text",
+  copyDone: "Copied to clipboard.",
+  copyFailed: "Copy failed in this browser. Select the text and copy it instead.",
+  printButton: "Plain text (.txt)",
+  startOver: "Start over",
+  exportError: "The export could not be created. Try again; your draft is still here.",
+  // Contact form
+  contactName: "Your name",
+  contactEmail: "Email address for the reply",
+  contactMessage: "Message",
+  contactSend: "Send message",
+  contactSending: "Sending…",
+  contactPlaceholder: "Tell us what happened — we read every message.",
+  contactSent: "Message sent. Thank you — we read every message.",
+  contactInvalid: "Please add your email address and a message before sending.",
+  contactFailed: "The message could not be sent. Please try again in a moment.",
+  contactStatusIdle: "",
+  // Chrome
+  menuLabel: "Menu",
+  skipToContent: "Skip to content",
+  footerNote: "Meeting Minutes Generator runs entirely in your browser. Nothing you paste or import is uploaded.",
+} as const;
 
-/** Every string the site's code uses, in the primary language. */
-const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
-} satisfies Record<string, string>;
+export type UiStrings = Record<keyof typeof en, string>;
 
-export type UiStringKey = keyof typeof primary;
-export type UiStrings = Record<UiStringKey, string>;
-
-/** Each secondary language, keyed by its locale code ("es", "pt"). Written
- * for that market, not translated word for word: its examples, units and
- * genres are the ones its visitors know. A key left out shows the primary
- * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
-};
-
-/** The strings of one language, the primary text filling any key it lacks. */
-export function uiStringsFor(language: string): UiStrings {
-  const code = (language || "").trim().toLowerCase();
-  const own = translations[code] ?? translations[code.split("-")[0]] ?? {};
-  return { ...primary, ...own } as UiStrings;
+export function uiStringsFor(_language = "en"): UiStrings {
+  return en as unknown as UiStrings;
 }
 
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
-export function formatMessage(template: string, values: Record<string, string | number>): string {
-  return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
-}
-
-/** A number as this language writes it (1,234.5 or 1.234,5). */
-export function formatNumber(value: number, language: string, options?: Intl.NumberFormatOptions): string {
-  return new Intl.NumberFormat(language || "en", options).format(value);
-}
-
-/** A price in its own currency, as this language writes it (R$ 29,90, 9,99 €). */
-export function formatPrice(amount: number, currency: string, language: string): string {
-  return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
+export function formatUi(template: string, values: Record<string, string | number>): string {
+  return template.replace(/\{(\w+)\}/g, (_m, key: string) => String(values[key] ?? ""));
 }
