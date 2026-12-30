@@ -20,6 +20,7 @@ export function WorkedExample() {
   const outputText = minutesOutputText(sample);
 
   const loadIntoTool = () => {
+    setRequested(true);
     window.dispatchEvent(new CustomEvent("mmg:load-sample", { detail: { notes: EXAMPLE_NOTES } }));
     document.getElementById("tool")?.scrollIntoView({ behavior: "smooth", block: "start" });
   };

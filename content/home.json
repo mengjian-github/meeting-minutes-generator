@@ -170,5 +170,19 @@
         }
       ]
     }
+  ],
+  "faq": [
+    {
+      "question": "Does the meeting minutes generator cost anything?",
+      "answer": "No. The tool is free and runs entirely in your browser. There is no paid tier, no subscription and no payment step anywhere on this site."
+    },
+    {
+      "question": "Do I need an account to use it?",
+      "answer": "No. There is no sign-up, no sign-in and nothing to install. Paste your notes or import a caption file and run the generator."
+    },
+    {
+      "question": "Is there anything to cancel?",
+      "answer": "No. Because there is no account, no plan and no payment, there is nothing to subscribe to and nothing to cancel. If you stop using the tool, no data is kept: your notes and drafts never leave your device."
+    }
   ]
 }

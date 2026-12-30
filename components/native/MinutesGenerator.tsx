@@ -11,6 +11,7 @@ import {
   type Minutes,
 } from "@/lib/minutes";
 import { downloadBlob, minutesToDocx } from "@/lib/minutes-export";
+import { mayReport, track } from "@/lib/shipsite-events";
 
 type Props = { ui: Record<string, string> };
 
@@ -186,6 +187,10 @@ export default function MinutesGenerator({ ui }: Props) {
     setBusy(true);
     setState("working");
     setStatus(ui.primaryWorking);
+    // This tool reports its own task steps: the root carries
+    // data-shipsite-manual-tasks, so the SiteEvents watcher skips its
+    // transition path and the run path reports here instead.
+    if (mayReport()) track("task_start");
     // Yield a frame so the working state paints before the synchronous parse.
     window.setTimeout(() => {
       try {
@@ -198,6 +203,7 @@ export default function MinutesGenerator({ ui }: Props) {
         setState("success");
         setStatus(ui.resultReady);
         setBusy(false);
+        if (mayReport()) track("task_complete");
         window.setTimeout(() => {
           outputRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
         }, 30);
@@ -206,6 +212,7 @@ export default function MinutesGenerator({ ui }: Props) {
         setError(ui.errorEmpty);
         setStatus("");
         setBusy(false);
+        if (mayReport()) track("task_error");
       }
     }, 30);
   }, [busy, meetingDate, notes, ui]);
@@ -308,6 +315,7 @@ export default function MinutesGenerator({ ui }: Props) {
       className="mins-tool"
       data-capability="minutes-generator"
       data-operation="tool-spec"
+      data-shipsite-manual-tasks=""
       data-state={state}
       data-tool-input-error={state === "error" ? "true" : undefined}
     >
