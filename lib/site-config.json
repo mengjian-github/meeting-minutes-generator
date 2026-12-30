@@ -1391,6 +1391,8 @@
   "attribution": false,
   "analyticsTags": {
     "ga4": "G-WYH4LJJCTT",
+    "clarity": "100wur2c7r2",
+    "gtm": "GTM-5FF42XZG",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "meetingminutesgenerator.com"
