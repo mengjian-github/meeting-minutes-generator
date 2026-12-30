@@ -54,7 +54,7 @@
     {
       "id": "transcript-example",
       "title": "From a Teams transcript to timestamped minutes",
-      "body": "Captions from a recorded call are a different starting problem: too much text, not too little. The same generator handles that direction, and the differences are worth seeing before you paste an hour of dialogue. For what the tool is, how its rule-based method works and who it serves, the [about page](/about/) covers it.",
+      "body": "Captions from a recorded call are a different starting problem: too much text, not too little. The same generator handles that direction, and the differences are worth seeing before you paste an hour of dialogue. For what the tool is, how its rule-based method works and who it serves, the [about page](/about/) covers it. For finished records to compare your draft against — a weekly team sample, a project kickoff and a board meeting — see [meeting minutes examples](/meeting-minutes-example/).",
       "steps": [
         {
           "title": "What a raw transcript looks like",

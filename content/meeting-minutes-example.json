@@ -1,0 +1,148 @@
+{
+  "title": "Meeting Minutes Example: Complete Samples to Reference",
+  "description": "Complete meeting minutes examples for a weekly team, project kickoff and board meeting, with raw notes, before-and-after edits and a send checklist.",
+  "h1": "Meeting Minutes Example: Complete Samples and What to Check",
+  "heroText": "A meeting minutes example should show both the finished record and the raw notes behind it. This page walks through an illustrative weekly team sample, a project kickoff and a board record, then gives a pre-send checklist. These are editorial worked examples, not output from the live editor; use the editor on the home page to draft from your own notes.",
+  "ctas": [
+    {
+      "label": "Open the minutes editor",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Read the meeting minutes guide",
+      "href": "/guide/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "weekly-sample",
+      "title": "Weekly team meeting minutes sample",
+      "body": "Start with the shape most teams send on the same day: a short record with attendees, decisions, owned actions and open questions. The sample below is a complete meeting minutes sample for a weekly team sync, not a blank form. Names, dates and topics are illustrative.",
+      "items": [
+        {
+          "title": "Meeting header and attendees",
+          "body": "**Date:** Tuesday, 14 May\n**Meeting:** Weekly team sync\n**Attendees:** Maya Patel (chair), Tom Alvarez, Priya Shah, Elena Rossi\n**Absent:** Sam Lee\n**Minutes taken by:** Jordan Kim\n\nThis header is enough for a weekly record. If the meeting was recorded, a link to the recording can sit under the header, but the minutes should stand alone."
+        },
+        {
+          "title": "Decisions",
+          "body": "1. Move the customer portal kickoff to Monday morning.\n2. Keep the current support rota for the next two weeks while the new schedule is reviewed.\n\nIn this meeting minutes example, only settled outcomes belong here. A suggestion that was still being debated, or a request that was refused, belongs in the discussion or the open questions, not in the decision list."
+        },
+        {
+          "title": "Action items",
+          "body": "1. **Maya Patel** — draft the kickoff checklist and share it with the project team — **Friday, 17 May**.\n2. **Tom Alvarez** — confirm venue accessibility and send the room details — **Wednesday, 22 May**.\n3. **Priya Shah** — circulate the updated support rota — **Thursday, 16 May**.\n\nEach line has a named person, a concrete deliverable and a date. If the notes name an owner but no date, the deadline stays blank for a person to confirm rather than being invented."
+        },
+        {
+          "title": "Open questions",
+          "body": "1. Does the launch need a separate accessibility review before the portal goes live?\n2. Who will cover the support rota during the week of the kickoff?\n\nThe first question has no owner in the notes, so no owner is shown. The second was raised by Tom and left unresolved; it is a question, not a decision."
+        }
+      ]
+    },
+    {
+      "id": "raw-notes-to-minutes",
+      "title": "Raw notes and how each entry was derived",
+      "body": "A useful meeting minutes example shows the move from rough notes to a finished record. Here are the raw notes for the weekly sync and the points a reviewer checks when turning them into minutes.",
+      "items": [
+        {
+          "title": "Raw notes (weekly sync)",
+          "body": "Maya: kickoff should move to Monday morning, everyone okay with that? Group agreed. Keep support rota as is for two weeks, Priya to send updated rota by Thursday. Tom will check venue access Wednesday. Someone asked whether we need a separate accessibility review before launch — no answer. Sam absent. Budget line still not approved; revisit next week. Maya to draft kickoff checklist by Friday."
+        },
+        {
+          "title": "Confirmed decision: moving the kickoff",
+          "body": "Raw note: “kickoff should move to Monday morning, everyone okay with that? Group agreed.” Finished entry: “Move the customer portal kickoff to Monday morning.” The note states a proposal, asks for agreement and records agreement, so the result is a confirmed decision. If the note had only said “maybe Monday”, the decision would have been left out."
+        },
+        {
+          "title": "Action items from named owners and dates",
+          "body": "Raw note: “Priya to send updated rota by Thursday” becomes “Priya Shah — circulate the updated support rota — Thursday, 16 May.” Raw note: “Tom will check venue access Wednesday” becomes “Tom Alvarez — confirm venue accessibility and send the room details — Wednesday, 22 May.” Raw note: “Maya to draft kickoff checklist by Friday” becomes the Friday action. Each owner and deadline is explicit in the source; the editor should not pair two people from one sentence or move a date to another action."
+        },
+        {
+          "title": "Open question and an uncertain field",
+          "body": "Raw note: “Someone asked whether we need a separate accessibility review before launch — no answer.” Finished entry: the accessibility question appears under open questions with no owner, because no one was named. The budget note says “still not approved; revisit next week”, so it is not written as a decision or an action with a deadline. Where a field is uncertain, leave it blank and mark it for a person to confirm before sending."
+        },
+        {
+          "title": "What manual review caught, and the editor's limit",
+          "body": "A manual pass caught two things: the support rota line could have been read as a new schedule when the note only says to keep the current rota for two weeks, and “everyone okay” needed checking against the attendee list because Sam was absent. The local rule-based editor works from explicit wording, is weaker on indirect language such as “everyone seemed fine”, and leaves missing owners or dates blank rather than guessing. That makes it a drafting aid, not a substitute for reading the notes."
+        }
+      ]
+    },
+    {
+      "id": "kickoff-sample",
+      "title": "Project kickoff meeting minutes example",
+      "body": "Kickoff minutes become the reference the team argues from later, so they need agreed scope, any stated out-of-scope items, decisions, owned actions with dates and open questions. This meeting minutes example pairs rough notes with a finished record for a customer portal migration kickoff.",
+      "items": [
+        {
+          "title": "Finished kickoff record",
+          "body": "**Date:** Wednesday, 22 May\n**Meeting:** Customer portal migration kickoff\n**Attendees:** Maya Patel (project lead), Priya Shah, Tom Alvarez, Elena Rossi, Sam Lee\n\n**Agreed scope:** Phase one covers account settings and billing history in the new portal.\n**Out of scope (as stated):** The mobile app redesign is not part of phase one.\n**Decision:** Phase one launches with account settings and billing history; the old portal remains available during migration.\n**Action items:**\n1. **Priya Shah** — share the data-mapping template — **Tuesday, 28 May**.\n2. **Sam Lee** — confirm the SSO test account — **Friday, 31 May**.\n3. **Elena Rossi** — draft the migration communications note — **Monday, 3 June**.\n**Open questions:**\n1. Will the old portal stay read-only after cutover?\n2. Does the accessibility review happen before or after the migration window?"
+        },
+        {
+          "title": "Rough kickoff notes and pairings",
+          "body": "Rough notes: “Phase one = account settings + billing history. Mobile redesign not in phase one. Launch phase one with both; keep old portal during migration. Priya to send mapping template Tuesday. Sam will confirm SSO test account by Friday. Elena to draft comms note by Monday. Open: old portal read-only after cutover? Accessibility review before or after migration? Someone should check the SSO certificate.” The finished record keeps the scope and the stated exclusion, turns only the explicit decisions into decisions, and pairs each action with the owner and date written in the notes. The SSO certificate line has no named owner and no date, so it stays out of the action list and can be raised as an open item."
+        },
+        {
+          "title": "What manual review caught, and the editor's limit",
+          "body": "A reviewer caught that “not in phase one” applied only to the mobile redesign, not to billing history, and that “could aim for end of month” was a proposed date rather than a confirmed deadline, so it was not used. The local rule-based editor follows explicit wording; it is weaker on indirect language such as “we probably won’t touch billing” and will not treat that as a stated scope exclusion. Out-of-scope items and deadlines need a clear statement in the notes or a human edit after drafting."
+        }
+      ]
+    },
+    {
+      "id": "board-sample",
+      "title": "Board meeting minutes example with motions and votes",
+      "body": "Board minutes are read for governance, so the record should keep motions, movers, seconders and outcomes exactly as they were stated. This board meeting minutes example pairs source notes with a finished record and shows where missing wording stays blank.",
+      "items": [
+        {
+          "title": "Source notes and motion wording",
+          "body": "Source notes: “Maya moved to approve the Q3 budget. Tom seconded. Vote recorded: 5 in favour, 1 abstention, 1 absent. Motion carried. Elena moved to adopt the revised travel policy. No seconder recorded. Vote not recorded in the notes. Everyone seemed fine with the travel policy. Next meeting: review the audit timeline.” The notes state one complete motion and one incomplete motion. The phrase “everyone seemed fine” is discussion, not a recorded vote."
+        },
+        {
+          "title": "Finished board record",
+          "body": "**Motions:**\n1. **Motion:** Approve the Q3 budget.\n   **Moved by:** Maya Patel.\n   **Seconded by:** Tom Alvarez.\n   **Outcome:** Carried — 5 in favour, 1 abstention, 1 absent.\n2. **Motion:** Adopt the revised travel policy.\n   **Moved by:** Elena Rossi.\n   **Seconded by:** [blank — not recorded; confirm before sending].\n   **Outcome:** [blank — vote not recorded; confirm before sending].\n\n**Next steps:** Review the audit timeline at the next meeting. No vote count, seconder or outcome is filled in where the source notes do not record it."
+        },
+        {
+          "title": "What manual review caught, and the editor's limit",
+          "body": "Manual review caught that “everyone seemed fine” could have been turned into a carried vote, and that the travel policy motion had a mover but no seconder and no recorded count. The local rule-based editor works from explicit wording; it is weaker on indirect language, and it leaves a missing seconder, vote count or outcome blank rather than inferring one. A seconder is not a yes vote, and a discussion comment is not an outcome."
+        },
+        {
+          "title": "Not legal advice",
+          "body": "This page is not legal advice. Board minutes requirements vary by jurisdiction, organization type and governing documents. Confirm the required motion wording, voting record and retention rules with your organization’s secretary, counsel or governing documents before you treat a sample as a compliance standard."
+        }
+      ]
+    },
+    {
+      "id": "mistakes-and-checklist",
+      "title": "Common mistakes and a pre-send checklist",
+      "body": "A meeting minutes example is only as good as its source. Most bad minutes fail in the same few places, so use this checklist before you send, whether you drafted from raw notes or from a caption file.",
+      "items": [
+        {
+          "title": "Keep proposals and negatives out of confirmed decisions",
+          "body": "If the note says “could”, “might”, “suggested” or “not approved”, do not file it as a decision. A decision needs a settled outcome in the source. Put a proposal under discussion or open questions, and a refusal or rejection where your format records it, not in the decision list."
+        },
+        {
+          "title": "Match every action to a named owner and deadline",
+          "body": "An action without an owner is a wish; an action without a deadline is easy to ignore. If the notes give only one of the two, show what was recorded and leave the other blank for confirmation. Do not pair an owner from one sentence with a date from another."
+        },
+        {
+          "title": "Do not treat a second as a yes vote",
+          "body": "In board or formal minutes, a seconder shows that a motion was properly put; it does not record how that person voted. Keep mover, seconder and vote count as separate fields, and leave any field blank when the source does not state it."
+        },
+        {
+          "title": "List open questions with an owner only when the source names one",
+          "body": "Open questions are unresolved items, not hidden actions. If the notes say “Priya to check”, that can be an action with a deadline if one is stated; if the notes only ask a question, list it without an owner. Do not assign follow-up by guesswork."
+        },
+        {
+          "title": "Run the sample through the editor",
+          "body": "When you are ready to draft from your own notes, use the [minutes editor on the home page](/) and check every generated line against the source pane. The [meeting minutes guide](/guide/) explains supported formats and common parsing problems; the samples on this page show the layouts a weekly, kickoff and board record should follow. [Draft from your own notes in the editor](/) when the checklist is complete."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Are these examples generated by the live editor?",
+      "answer": "No. Each meeting minutes example on this page is an editorial worked example written to show what a finished record and its source notes can look like. The live editor is a local rule-based drafting tool; run your own notes through it and check the result against these patterns."
+    },
+    {
+      "question": "Can I copy a sample into my own document?",
+      "answer": "Yes, the wording is illustrative and free to adapt, but replace names, dates and topics with your meeting’s facts. For blank layouts, start an empty draft in the [minutes editor](/), then copy the weekly, project kickoff or board structure from the samples on this page."
+    }
+  ]
+}

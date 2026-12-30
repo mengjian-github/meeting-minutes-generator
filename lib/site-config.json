@@ -179,6 +179,17 @@
       "navLabel": "About",
       "lastModified": "2026-12-29",
       "canonical": "/about/"
+    },
+    {
+      "path": "/meeting-minutes-example/",
+      "contentKey": "meeting-minutes-example",
+      "role": "guide",
+      "title": "Meeting Minutes Example: Complete Samples to Reference",
+      "description": "Complete meeting minutes examples for a weekly team, project kickoff and board meeting, with raw notes, before-and-after edits and a send checklist.",
+      "index": true,
+      "navLabel": "Minutes Examples",
+      "lastModified": "2026-12-30",
+      "canonical": "/meeting-minutes-example/"
     }
   ],
   "nav": [
@@ -189,6 +200,10 @@
     {
       "label": "Guide",
       "href": "/guide/"
+    },
+    {
+      "label": "Minutes Examples",
+      "href": "/meeting-minutes-example/"
     },
     {
       "label": "About",
@@ -1361,6 +1376,10 @@
         {
           "label": "Generator",
           "href": "/"
+        },
+        {
+          "label": "Minutes Examples",
+          "href": "/meeting-minutes-example/"
         },
         {
           "label": "Contact",
