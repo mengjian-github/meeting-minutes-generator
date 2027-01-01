@@ -254,6 +254,12 @@
   margin: 0 0 12px;
   text-wrap: balance;
 }
+.page-hero .cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1rem;
+}
 .page-lede {
   font-size: 18px;
   line-height: 1.6;
@@ -302,7 +308,7 @@
 
 .doc-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 220px;
+  grid-template-columns: 220px minmax(0, 1fr);
   gap: 48px;
   align-items: start;
   padding-bottom: 56px;
@@ -316,9 +322,21 @@
   display: grid;
   gap: 10px;
 }
+@media (min-width: 861px) and (min-height: 480px) {
+  .doc-aside {
+    position: sticky;
+    top: 24px;
+    max-height: calc(100vh - 48px);
+    overflow-y: auto;
+  }
+  .doc-aside:focus-within {
+    margin: 0 -6px -6px;
+    padding: 0 6px 6px;
+    max-height: calc(100vh - 42px);
+  }
+}
+.doc-aside a:focus-visible { scroll-margin-block: 6px; }
 .doc-toc {
-  position: sticky;
-  top: 24px;
   font-size: 14px;
 }
 .doc-toc .doc-toc-title {

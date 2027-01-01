@@ -1,6 +1,7 @@
 "use client";
 
-import { useCallback, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { EXAMPLE_NOTES } from "./WorkedExample";
 import {
   generateMinutes,
   minutesToCSV,
@@ -73,7 +74,8 @@ function ItemList({
             aria-label={`${ui.resultTitle}: ${kindLabels[kind]}`}
             onBlur={(e) => {
               const next = (e.currentTarget.textContent ?? "").replace(/\s+/g, " ").trim();
-              if (next && next !== it.text) onEdit(kind, it.id, next);
+              if (!next) e.currentTarget.textContent = it.text;
+              else if (next !== it.text) onEdit(kind, it.id, next);
             }}
           >
             {it.text}
@@ -121,9 +123,21 @@ export default function MinutesGenerator({ ui }: Props) {
   const outputRef = useRef<HTMLDivElement | null>(null);
   const notesRef = useRef<HTMLTextAreaElement | null>(null);
 
+  const [previous, setPrevious] = useState<{
+    notes: string;
+    meetingDate: string;
+    minutes: Minutes | null;
+    attendeesText: string;
+    fileName: string;
+  } | null>(null);
+  // Invalidate older asynchronous file reads and draft timers when switching meetings.
+  const revision = useRef(0);
+
   const hasNotes = notes.trim().length > 0;
 
   const setNotesFrom = (value: string) => {
+    revision.current++;
+    setBusy(false);
     setNotes(value);
     setMinutes(null);
     setAttendeesText("");
@@ -132,10 +146,13 @@ export default function MinutesGenerator({ ui }: Props) {
     setStatus("");
   };
 
-  const fillSample = useCallback(() => {
-    const sample = SAMPLE_NOTES;
+  const fillSample = useCallback((sample: string) => {
+    revision.current++;
+    setBusy(false);
+    const sameExample = notes === EXAMPLE_NOTES || notes === SAMPLE_NOTES;
+    setPrevious((saved) => saved && sameExample ? saved : { notes, meetingDate, minutes, attendeesText, fileName });
     setNotes(sample);
-    setMeetingDate(todayISO());
+    setMeetingDate("");
     setMinutes(null);
     setAttendeesText("");
     setState("idle");
@@ -143,10 +160,37 @@ export default function MinutesGenerator({ ui }: Props) {
     setStatus(ui.sampleLoaded);
     setFileName("");
     notesRef.current?.focus();
-  }, [ui.sampleLoaded]);
+  }, [notes, meetingDate, minutes, attendeesText, fileName, ui.sampleLoaded]);
+
+  useEffect(() => {
+    const onSample = () => {
+      fillSample(EXAMPLE_NOTES);
+      document.getElementById("tool")?.scrollIntoView({ block: "start" });
+    };
+    window.addEventListener("mmg:load-sample", onSample);
+    return () => window.removeEventListener("mmg:load-sample", onSample);
+  }, [fillSample]);
+
+  const undoSample = () => {
+    if (!previous) return;
+    revision.current++;
+    setBusy(false);
+    setNotes(previous.notes);
+    setMeetingDate(previous.meetingDate);
+    setMinutes(previous.minutes);
+    setAttendeesText(previous.attendeesText);
+    setFileName(previous.fileName);
+    setState(previous.minutes ? "success" : "idle");
+    setError("");
+    setStatus("");
+    setPrevious(null);
+    notesRef.current?.focus();
+  };
 
   const readFile = useCallback(
     async (file: File) => {
+      const reading = ++revision.current;
+      setBusy(false);
       setError("");
       if (file.size > MAX_FILE) {
         setState("error");
@@ -155,11 +199,13 @@ export default function MinutesGenerator({ ui }: Props) {
       }
       try {
         const text = await file.text();
+        if (reading !== revision.current) return;
         if (!text.trim()) {
           setState("error");
           setError(ui.errorEmpty);
           return;
         }
+        setPrevious(null);
         setNotes(text);
         setMinutes(null);
         setAttendeesText("");
@@ -167,6 +213,7 @@ export default function MinutesGenerator({ ui }: Props) {
         setStatus("");
         setFileName(file.name);
       } catch {
+        if (reading !== revision.current) return;
         setState("error");
         setError(ui.errorFile);
       }
@@ -176,6 +223,7 @@ export default function MinutesGenerator({ ui }: Props) {
 
   const run = useCallback(() => {
     if (busy) return;
+    const drafting = ++revision.current;
     const source = notes.trim();
     if (!source) {
       setState("error");
@@ -194,6 +242,7 @@ export default function MinutesGenerator({ ui }: Props) {
     // Yield a frame so the working state paints before the synchronous parse.
     window.setTimeout(() => {
       try {
+        if (drafting !== revision.current) return;
         const result = generateMinutes(source);
         if (meetingDate) {
           result.title = `${result.title} — ${meetingDate}`;
@@ -205,6 +254,7 @@ export default function MinutesGenerator({ ui }: Props) {
         setBusy(false);
         if (mayReport()) track("task_complete");
         window.setTimeout(() => {
+          if (drafting !== revision.current) return;
           outputRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
         }, 30);
       } catch {
@@ -299,6 +349,9 @@ export default function MinutesGenerator({ ui }: Props) {
   };
 
   const startOver = () => {
+    revision.current++;
+    setBusy(false);
+    setPrevious(null);
     setNotes("");
     setMeetingDate("");
     setMinutes(null);
@@ -325,7 +378,7 @@ export default function MinutesGenerator({ ui }: Props) {
             <label htmlFor="mins-notes" className="mins-label">
               {ui.notesLabel}
             </label>
-            <button type="button" className="mins-quiet" onClick={fillSample} data-shipsite-sample data-shipsite-example="">
+            <button type="button" className="mins-quiet" onClick={() => fillSample(SAMPLE_NOTES)} data-shipsite-sample data-shipsite-example="">
               {ui.sampleButton}
             </button>
           </div>
@@ -390,6 +443,12 @@ export default function MinutesGenerator({ ui }: Props) {
               </div>
             </details>
           </div>
+          {previous ? (
+            <div>
+              {status === ui.sampleLoaded ? <p role="status" className="mins-status">{status}</p> : null}
+              <button type="button" className="mins-quiet" onClick={undoSample}>Undo sample</button>
+            </div>
+          ) : null}
           <div className="mins-action-row">
             <button
               type="button"
@@ -423,7 +482,7 @@ export default function MinutesGenerator({ ui }: Props) {
             <div className="mins-result" data-tool-output="" ref={outputRef}>
               <div className="mins-result-head">
                 <h2 className="mins-result-title">{ui.resultTitle}</h2>
-                <span className="mins-result-date">{meetingDate || todayISO()}</span>
+                {meetingDate ? <span className="mins-result-date">{meetingDate}</span> : null}
               </div>
               <p className="mins-stats">
                 {fmt(ui.statsLine, { turns: current.stats.turns, words: current.stats.words })}
@@ -435,7 +494,7 @@ export default function MinutesGenerator({ ui }: Props) {
 
               <section className="mins-block">
                 <h3 className="mins-h">{ui.attendees}</h3>
-                {current.attendees.length > 0 ? (
+                {minutes && minutes.attendees.length > 0 ? (
                   <input
                     className="mins-attendees"
                     aria-label={ui.attendees}

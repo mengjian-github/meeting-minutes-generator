@@ -42,7 +42,7 @@
       ],
       "copyContractRef": "copy:ae78f70d6275d9693f5c4dc13ee787564db1683460dc82fd04b78d0bb22b227e",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-29"
+      "lastModified": "2026-12-31"
     },
     {
       "path": "/contact/",
@@ -112,7 +112,7 @@
       "routeArchetype": "article_guide",
       "indexPolicy": "index",
       "publicExposure": true,
-      "lastModified": "2026-12-30"
+      "lastModified": "2026-12-31"
     },
     {
       "path": "/terms/",

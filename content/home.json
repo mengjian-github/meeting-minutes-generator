@@ -183,6 +183,14 @@
     {
       "question": "Is there anything to cancel?",
       "answer": "No. Because there is no account, no plan and no payment, there is nothing to subscribe to and nothing to cancel. If you stop using the tool, no data is kept: your notes and drafts never leave your device."
+    },
+    {
+      "question": "Is there a meeting minutes template I can copy?",
+      "answer": "Yes. A minutes template has six blocks: heading with meeting name, date and attendees; one heading per topic discussed; confirmed decisions; action items with an owner and a deadline each; open questions; and, for board meetings, motions with their votes. The generator produces that same structure from your notes, and the template section on this page walks through each block. Where your notes gave no owner or date, the cell stays blank rather than being guessed."
+    },
+    {
+      "question": "Do you have a board meeting minutes template?",
+      "answer": "Board minutes follow the same six blocks with one addition: agenda items in order, each motion as worded with who moved it and its recorded outcome, votes and abstentions, and matters arising from the previous minutes. A second means the motion progressed, not that it carried. The generator keeps each motion and its vote as separate entries linked to the source line, and leaves a missing outcome unresolved instead of filling it in."
     }
   ]
 }

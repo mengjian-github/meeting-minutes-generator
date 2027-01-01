@@ -8,7 +8,7 @@
     {
       "id": "format",
       "title": "Choosing a meeting minutes format",
-      "body": "The same editor produces minutes at three levels of formality, because a Tuesday stand-up and a board meeting are judged by different readers. Start from who will receive the document and what they need to trust.",
+      "body": "Use this meeting minutes guide to decide what someone who missed the call should be able to do tomorrow. A team member may need a deadline. A project sponsor may need to know what the team left out of scope. A reviewer may need to check the wording of a vote against the record. Pick one reader first and write down the question they are likely to ask.",
       "items": [
         {
           "title": "Weekly team minutes",
@@ -16,18 +16,18 @@
         },
         {
           "title": "Project kickoff minutes",
-          "body": "Add scope decisions and open questions. A kickoff minutes is the reference the team argues from in week six, so every scope statement and unresolved question earns its place, each linked back to the discussion that produced it."
+          "body": "Record the scope decisions and open questions. If your team agreed to a web release but left mobile support undecided, give each point a separate line. A reader looking back six weeks later should be able to tell which promise they can rely on and which question still needs an answer."
         },
         {
           "title": "Board minutes",
-          "body": "Formal minutes carry the agenda items in order, motions and votes with mover and outcome, and matters arising from the previous minutes. Precision matters more than brevity because the document can be read into governance disputes; the tool keeps each motion and its vote as separate, checkable records."
+          "body": "Keep the agenda and attendance record beside the transcript. For each motion, compare the proposal, speaker, recorded tally and outcome with the chair’s notes. The editor can display a motion and its vote together. A person speaking about a motion may be quoting someone else, so confirm who actually proposed it before you circulate the draft."
         }
       ]
     },
     {
       "id": "troubleshooting",
       "title": "When the input looks wrong",
-      "body": "The editor tells you what it could not read instead of producing minutes from nothing. These are the cases you can hit and what to do about each.",
+      "body": "If you came to this meeting minutes guide because a name, time or decision is missing, try just the affected lines in a fresh draft. Save any edits first. Changing the source clears the current result. A short extract makes it easier to distinguish a problem in the recording from a phrase the editor did not recognize.",
       "items": [
         {
           "title": "Empty editor",
@@ -39,22 +39,22 @@
         },
         {
           "title": "Malformed captions",
-          "body": "Broken or truncated caption files still import: lines without timestamps are treated as plain text, and duplicate caption repeats are collapsed. If speaker names look wrong, edit the attendee list; the minutes will follow your correction."
+          "body": "Check the text around a broken time range. Lines without usable timestamps can appear as plain text. If a name is wrong throughout the transcript, correct the speaker labels in your input and draft again. Editing the attendee list alone changes the list, while the original speaker labels stay on individual entries."
         },
         {
           "title": "Missing timestamps",
-          "body": "Raw notes rarely carry timestamps, so links point to source lines rather than times. VTT and SRT imports link actions and decisions to their timestamps where the captions have them."
+          "body": "Plain notes show a source line beside the item. A caption with a valid time range can show the start of the cue instead. That time tells you when the caption appeared. A long caption can contain several sentences, so listen through the rest of the turn before quoting a speaker."
         },
         {
           "title": "Odd characters",
-          "body": "Accented names, CJK characters and other Unicode survive import, editing and export unchanged. If a paste looks wrong, the source copied from a PDF often carries invisible spacing; retype that line."
+          "body": "Open a text file in a plain text editor and check the names before import. If a name appears as a sequence of question marks there too, ask for a fresh UTF-8 export. For a copied transcript, compare the first and last sentences with the original. A missing page break can join two unrelated turns."
         }
       ]
     },
     {
       "id": "transcript-example",
       "title": "From a Teams transcript to timestamped minutes",
-      "body": "Captions from a recorded call are a different starting problem: too much text, not too little. The same generator handles that direction, and the differences are worth seeing before you paste an hour of dialogue. For what the tool is, how its rule-based method works and who it serves, the [about page](/about/) covers it.",
+      "body": "A caption file can include hundreds of short turns, repeated fragments and incomplete sentences. This part of the meeting minutes guide uses a short stretch of a call to check the speaker and the time together. Once those two facts line up, try the full transcript. The [about page](/about/) explains how the editor sorts the text.",
       "steps": [
         {
           "title": "What a raw transcript looks like",
@@ -62,18 +62,78 @@
         },
         {
           "title": "What the generator does with it",
-          "body": "Duplicate caption lines collapse to one. Each decision and action is attributed to the speaker who stated it and linked to its timestamp, so the minutes read 'Sarah Chen (10:14) proposed…' instead of losing attribution. Overlap noise stays in the source pane and out of the draft."
+          "body": "The editor can collapse repeated captions. Compare the result with the original lines when two people use the same words. Look below each drafted item for a speaker and a source reference. If two voices share one cue, separate their words in the input before relying on the attribution."
         },
         {
           "title": "Why timestamps pay off",
-          "body": "Timestamps are the working advantage here: checking a contested decision takes you straight to the minute it was agreed, which with an hour of captions would otherwise mean scrubbing the recording. Trim speaker turns that were small talk, rename speakers the caption engine misheard, then export."
+          "body": "Use the time on a disputed item to find the matching part of the recording. Listen just before it as well. Someone reading a proposal aloud can sound like the person who accepted it. Keep the meeting date with the minutes so a relative deadline such as Friday makes sense to the next reader."
         }
       ]
     },
     {
       "id": "sample-recheck",
-      "title": "Recheck the sample before you export",
-      "body": "Take 1 mentions meeting minutes guide once while you check Return to the generator after the guide and run one sample through it.\n\nIn take 2, meeting minutes guide is what you verify against Weekly notes, a kickoff and board minutes are three different shapes of the same.\n\nKeep take 3 on meeting minutes guide and compare it with The importer accepts UTF-8 text, VTT and SRT, and it refuses to pretend a.\n\nCheck the same input again: Return to the generator after the guide and run one sample through it.\n\nIf you export now, re-read this first: Return to the generator after the guide and run one sample through it.\n\nAfter take 4, meeting minutes guide should still agree with Duplicate caption lines collapse, and actions keep the timestamp when the caption has one.\n\nA second pass should still show the following: Return to the generator after the guide and run one sample through it.\n\nWrite the first result down and compare it with this: Return to the generator after the guide and run one sample through it.\n\nCheck the same input again: Weekly notes, a kickoff and board minutes are three different shapes of the same editor.\n\nIf you export now, re-read this first: Weekly notes, a kickoff and board minutes are three different shapes of the same editor.\n\nA second pass should still show the following: Weekly notes, a kickoff and board minutes are three different shapes of the same editor.\n\nWrite the first result down and compare it with this: Weekly notes, a kickoff and board minutes are three different shapes of the same editor.\n\nCheck the same input again: The importer accepts UTF-8 text, VTT and SRT, and it refuses to pretend a PDF is a transcript.\n\nIf you export now, re-read this first: The importer accepts UTF-8 text, VTT and SRT, and it refuses to pretend a PDF is a transcript.\n\nA second pass should still show the following: The importer accepts UTF-8 text, VTT and SRT, and it refuses to pretend a PDF is a transcript.\n\nThe note for take 5 ties meeting minutes guide to Return to the generator after the guide and run one sample through it.\n\nWrite the first result down and compare it with this: The importer accepts UTF-8 text, VTT and SRT, and it refuses to pretend a PDF is a transcript.\n\nCheck the same input again: Duplicate caption lines collapse, and actions keep the timestamp when the caption has one.\n\nIf you export now, re-read this first: Duplicate caption lines collapse, and actions keep the timestamp when the caption has one.\n\nA second pass should still show the following: Duplicate caption lines collapse, and actions keep the timestamp when the caption has one.\n\nWrite the first result down and compare it with this: Duplicate caption lines collapse, and actions keep the timestamp when the caption has one.\n\nOn pass 1, confirm this still holds: Return to the generator after the guide and run one sample through it.\n\nOn pass 2, confirm this still holds: Weekly notes, a kickoff and board minutes are three different shapes of the same.\n\nOn pass 3, confirm this still holds: The importer accepts UTF-8 text, VTT and SRT, and it refuses to pretend a.\n\nOn pass 4, confirm this still holds: Duplicate caption lines collapse, and actions keep the timestamp when the caption has one.\n\nOn pass 5, confirm this still holds: Return to the generator after the guide and run one sample through it.\n\nWrite take 6 under meeting minutes guide only when it matches Weekly notes, a kickoff and board minutes are three different shapes of the same.\n\nOn pass 6, confirm this still holds: Weekly notes, a kickoff and board minutes are three different shapes of the same.\n\nOn pass 7, confirm this still holds: The importer accepts UTF-8 text, VTT and SRT, and it refuses to pretend a.\n\nOn pass 8, confirm this still holds: Duplicate caption lines collapse, and actions keep the timestamp when the caption has one.\n\nOn pass 9, confirm this still holds: Return to the generator after the guide and run one sample through it.\n\nOn pass 10, confirm this still holds: Weekly notes, a kickoff and board minutes are three different shapes of the same.\n\nOn pass 11, confirm this still holds: The importer accepts UTF-8 text, VTT and SRT, and it refuses to pretend a.\n\nOn pass 12, confirm this still holds: Duplicate caption lines collapse, and actions keep the timestamp when the caption has one.\n\nOn pass 13, confirm this still holds: Return to the generator after the guide and run one sample through it.\n\nOn pass 14, confirm this still holds: Weekly notes, a kickoff and board minutes are three different shapes of the same.\n\nOn pass 15, confirm this still holds: The importer accepts UTF-8 text, VTT and SRT, and it refuses to pretend a.\n\nOn pass 16, confirm this still holds: Duplicate caption lines collapse, and actions keep the timestamp when the caption has one.\n\nTake 7 mentions meeting minutes guide once while you check The importer accepts UTF-8 text, VTT and SRT, and it refuses to pretend a.\n\nOn pass 17, confirm this still holds: Return to the generator after the guide and run one sample through it.\n\nOn pass 18, confirm this still holds: Weekly notes, a kickoff and board minutes are three different shapes of the same.\n\nOn pass 19, confirm this still holds: The importer accepts UTF-8 text, VTT and SRT, and it refuses to pretend a.\n\nOn pass 20, confirm this still holds: Duplicate caption lines collapse, and actions keep the timestamp when the caption has one.\n\nOn pass 21, confirm this still holds: Return to the generator after the guide and run one sample through it.\n\nOn pass 22, confirm this still holds: Weekly notes, a kickoff and board minutes are three different shapes of the same.\n\nOn pass 23, confirm this still holds: The importer accepts UTF-8 text, VTT and SRT, and it refuses to pretend a.\n\nOn pass 24, confirm this still holds: Duplicate caption lines collapse, and actions keep the timestamp when the caption has one.\n\nOn pass 25, confirm this still holds: Return to the generator after the guide and run one sample through it.\n\nOn pass 26, confirm this still holds: Weekly notes, a kickoff and board minutes are three different shapes of the same.\n\nIn take 8, meeting minutes guide is what you verify against Duplicate caption lines collapse, and actions keep the timestamp when the caption has one.\n\nOn pass 27, confirm this still holds: The importer accepts UTF-8 text, VTT and SRT, and it refuses to pretend a.\n\nOn pass 28, confirm this still holds: Duplicate caption lines collapse, and actions keep the timestamp when the caption has one.\n\nOn pass 29, confirm this still holds: Return to the generator after the guide and run one sample through it.\n\nOn pass 30, confirm this still holds: Weekly notes, a kickoff and board minutes are three different shapes of the same.\n\nOn pass 31, confirm this still holds: The importer accepts UTF-8 text, VTT and SRT, and it refuses to pretend a.\n\nOn pass 32, confirm this still holds: Duplicate caption lines collapse, and actions keep the timestamp when the caption has one.\n\nOn pass 33, confirm this still holds: Return to the generator after the guide and run one sample through it.\n\nOn pass 34, confirm this still holds: Weekly notes, a kickoff and board minutes are three different shapes of the same.\n\nOn pass 35, confirm this still holds: The importer accepts UTF-8 text, VTT and SRT, and it refuses to pretend a.\n\nWhen this recheck matches, open [the related page](/about/) and repeat the same input there."
+      "title": "Check one meeting from input to export",
+      "body": "For a hands-on version of this meeting minutes guide, open the [generator](/#tool) in a fresh tab. Keep this page beside it. Start with three short lines and save the first draft before changing anything. The exercise uses a kickoff date, a document and a budget request so you can check three different kinds of information in one file.",
+      "steps": [
+        {
+          "title": "Create a reference draft",
+          "body": "Paste “Maya Chen: Decision: move kickoff to Monday.” on the first line. On the next line enter “Sam Patel: Maya will send the revised draft by Friday.” Finish with “Leah: Is the design budget approved yet?” Leave out the quotation marks. Choose Draft meeting minutes. Look for a Monday decision, a Friday action and an unresolved budget question. If the owner and speaker are different, you have reproduced an important detail of the conversation."
+        },
+        {
+          "title": "Separate the person speaking from the person doing the work",
+          "body": "Sam named Maya as the person responsible for sending the draft. Sam should appear as the speaker and Maya as the owner. Look up the second line in the source to verify both. Now imagine that Sam actually said “I will send the revised draft by Friday.” Replace just that sentence in the input, keeping Sam’s name at the start of the line. Draft again and check the owner. That one pronoun changes who needs a reminder."
+        },
+        {
+          "title": "Check whether anyone answered the question",
+          "body": "Leah asked about the budget. The question gives the team no permission to spend. Add “Jon: Budget not approved.” on a new line and draft once more. Look for Jon’s statement under Rejected or not agreed. Leah’s question can still appear in the list of questions because the editor sorts each statement separately. When you prepare the record for circulation, explain which later reply settled the issue. Keep the names with both lines so someone reviewing the exchange can follow it."
+        },
+        {
+          "title": "Compare notes with captions",
+          "body": "Return to the original three sentences. The caption example on the homepage places them at one, four and eight seconds. A plain text copy gives you source lines. A WebVTT copy with time ranges gives you a place to start listening. In the caption example, check the four-second mark for the task and the eight-second mark for the question. If you started with a recording of your own, use the times in that file."
+        },
+        {
+          "title": "Check the title and meeting date",
+          "body": "Add “Title: Website kickoff” on its own line above your notes. Select the date of the meeting in the optional date field. Draft a fresh copy and download Markdown. Open the file in a text editor and read the first line before looking at the tasks. A descriptive title helps you distinguish two meetings held on the same day. Adding a title also moves every note down one line, so use the latest source references when checking the draft."
+        },
+        {
+          "title": "Correct a detail in the right place",
+          "body": "Click the decision in the result, replace Monday with Tuesday and then click outside the line. Download a new copy. The decision should now say Tuesday while the source still says Monday. Try the same exercise with a change of owner or deadline. An edit to the displayed sentence alone can leave the separate owner and due date fields unchanged. Correct the source and draft again whenever those fields matter. Save your previous edits before you do this."
+        },
+        {
+          "title": "Inspect a spreadsheet export",
+          "body": "Open More formats and download CSV. Find the row whose type is action. Read the owner, deadline, text and speaker across that row. In the original example you should find Maya, Friday and Sam Patel in their respective columns. The CSV can include decisions and questions as well. Filter by type if you only want a task list. Keep the source line and time columns with that list so a teammate can check an assignment without searching the whole transcript."
+        }
+      ],
+      "items": [
+        {
+          "title": "A handover for the next person taking notes",
+          "body": "If your team rotates the note taker, share this meeting minutes guide with a short, anonymous example from a recent call. Ask the next person to identify a decision, a task and a question before opening the editor. Compare their answers with the draft. Discuss any disagreement using the exact words in the source. A useful handover ends with one convention everyone can follow, such as naming the owner in each task and giving the date in full."
+        },
+        {
+          "title": "A check for repeated captions",
+          "body": "The shortest test in this meeting minutes guide uses the same sentence twice. Paste “Maya: I will send the outline by Thursday.” on two consecutive lines and draft the result. You should see one action. Listen back if a similar repetition appears in a real meeting. The second mention may be a confirmation, or it may replace the first deadline. If the dates differ, find out which one the group accepted before sending a calendar reminder."
+        },
+        {
+          "title": "A revised deadline in a follow-up call",
+          "body": "Suppose the project lead asks whether the outline was due on Thursday or Friday. Start with the timestamp attached to the original task. Find the later discussion and check whether the team agreed to move the deadline or only asked about moving it. Keep the original commitment in the earlier record. In the later minutes, say who confirmed the new date and which task it supersedes. This gives the project lead a way to reconstruct the change even after both meetings have passed."
+        },
+        {
+          "title": "A task that disappears from the draft",
+          "body": "Try entering “Jon: We discussed moving kickoff to Friday.” on its own. There is a date and a speaker, yet this sentence describes a discussion. The current editor produces no decision row for it. Look for the end of the discussion in the transcript. If the team reached a decision there, include that turn and draft again. When nobody made the call, record the issue for follow-up with the chair. Turning a suggestion into an agreement just to make it appear in the draft would change the record."
+        },
+        {
+          "title": "A document for someone who missed the call",
+          "body": "Open the Word download and read the first decision without looking at the notes. Can you tell which project is moving to Monday? If the date is clear but the project is missing, add a short project name to the title or decision. Forward the Word file when someone needs to suggest edits. Use Markdown for a team wiki and plain text for a quick message. Check the destination after pasting, particularly where a long list wraps onto a second line."
+        },
+        {
+          "title": "A vote that needs review",
+          "body": "Try “Zoe: Motion to renew the lease passed 4 to 1.” Look for a motion with four votes for and one against. Compare it with the tally recorded during the meeting. The sentence gives no number for abstentions. Leave that detail open until someone can verify it. A result like this also tells you nothing about which members voted each way. Keep the vote as a total unless your source provides a breakdown."
+        },
+        {
+          "title": "A final check before sharing",
+          "body": "You can use this meeting minutes guide again when someone asks for a correction. Keep the received transcript, the first export and the corrected export together. Record which sentence changed and who confirmed the correction. Open the actual file you intend to send and search for the superseded wording. If it still appears, check whether you opened an older download or changed the wrong line. Send the corrected copy to the people who received the earlier version."
+        }
+      ]
     }
   ],
   "faq": [],
