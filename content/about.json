@@ -72,7 +72,7 @@
         },
         {
           "title": "Missing facts stay blank",
-          "body": "The generator does not fill gaps to make a minutes template look complete. If an action has no stated owner, a deadline was never agreed, a question received no answer or a vote result is absent from the text, the relevant detail is left blank. Blank fields tell you what to verify; invented details would create new work and new risk."
+          "body": "The generator does not fill gaps to make a [meeting minutes template](/) look complete. If an action has no stated owner, a deadline was never agreed, a question received no answer or a vote result is absent from the text, the relevant detail is left blank. Blank fields tell you what to verify; invented details would create new work and new risk."
         },
         {
           "title": "Your corrections remain authoritative",
