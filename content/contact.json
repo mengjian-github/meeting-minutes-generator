@@ -2,7 +2,7 @@
   "title": "Contact Meeting Minutes Generator",
   "description": "Write to Meeting Minutes Generator about a result, a missing feature or privacy. The message form on this page reaches the owner directly.",
   "h1": "Contact",
-  "heroText": "Meeting Minutes Generator is run by its owner, and the message form on this page goes straight to them. Write about anything on the site: a result that looks wrong, a format the editor does not accept, or a question about how your notes are handled.",
+  "heroText": "Meeting Minutes Generator is run by its owner, and the message form on this page goes straight to them. The tool turns rough notes or Teams and Zoom captions into structured, editable meeting minutes entirely in your browser, so most questions are about a result that looks wrong, a format the editor does not accept, or how your notes are handled. Whatever the reason, write below and a person reads it — no ticket queue, no bot reply.",
   "ctas": [
     {
       "label": "Open the editor",
@@ -14,7 +14,7 @@
     {
       "id": "what-to-write",
       "title": "What to write about",
-      "body": "Most messages fall into one of these groups. Whichever yours is, the more specific you are, the faster it can be fixed.",
+      "body": "You can contact us about anything on the site, but most messages fall into one of these groups. Whichever yours is, the more specific you are, the faster it can be fixed. Remember that meeting notes pasted into the editor are never transmitted or stored, so if you are reporting a parsing problem, include a short invented snippet that reproduces it instead of real minutes.",
       "items": [
         {
           "title": "A result that looks wrong",
@@ -37,7 +37,12 @@
     {
       "id": "what-to-include",
       "title": "What to include",
-      "body": "For anything that behaves wrong, include the input you gave and the result you expected. A screenshot of the editor helps; a full meeting transcript is not needed when the same problem appears with the sample notes.",
+      "body": "For anything that behaves wrong, include the input you gave and the result you expected. A screenshot of the editor helps; a full meeting transcript is not needed when the same problem appears with the sample notes. If the problem involves a file, say whether it was a .txt, .vtt or .srt import, and for exports name the format: Word, actions CSV, Markdown, plain text, copy or print."
+    },
+    {
+      "id": "response-time",
+      "title": "When you will hear back",
+      "body": "Messages sent through the form on this page are read by the site's owner, who replies personally. Most messages get a reply within two business days, and anything about a reproducible bug in the [meeting minutes generator](/) usually sooner. You will only receive a reply if you give a working email address, and your address is used for that reply alone — it is never added to a mailing list or shared. If you do not need an answer and are just reporting a problem, say so; a one-line fix note still helps.",
       "items": [
         {
           "title": "What we cannot help with",
